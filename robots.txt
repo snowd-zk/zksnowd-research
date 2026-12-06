@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://snowd-zk.github.io/zksnowd-research/sitemap.xml

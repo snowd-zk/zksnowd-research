@@ -6,6 +6,34 @@
   <description>영지식증명(ZKP), 양자내성암호(PQC), 기관용 디지털자산 인프라 리포트를 분석하고 실무 시사점을 정리합니다.</description>
   <language>ko-KR</language>
   <item>
+    <title>양자컴퓨터가 21초 만에 지갑 열쇠를 복제하면 이더리움 12초 블록도 뚫립니다</title>
+    <link>https://snowd-zk.github.io/zksnowd-research/posts/google-quantum-ecc-21s-attack/</link>
+    <guid>https://snowd-zk.github.io/zksnowd-research/posts/google-quantum-ecc-21s-attack/</guid>
+    <category>양자내성암호 및 시스템 보안</category>
+    <description>그동안 코인 투자자들 사이에서는 지갑 주소를 한 번만 쓰고 버리거나 블록이 12초 만에 닫히는 이더리움을 쓰면 양자컴퓨터가 등장해도 송금 도중에는 안전하다는 믿음이 있었습니다. 그런데 최근 발표된 새 연구를 뜯어보니 여러 대의 양자컴퓨터가 역할을 나눠 동시에 계산하는 방식...</description>
+  </item>
+  <item>
+    <title>AI가 암호학을 끝낼까? 비탈릭 부테린이 짚은 생존 공식 5가지</title>
+    <link>https://snowd-zk.github.io/zksnowd-research/posts/vitalik-crypto-longterm-prediction/</link>
+    <guid>https://snowd-zk.github.io/zksnowd-research/posts/vitalik-crypto-longterm-prediction/</guid>
+    <category>양자내성암호 및 시스템 보안</category>
+    <description>AI가 수학 난제를 척척 풀어내는 뉴스를 볼 때마다, 우리가 쓰는 암호 체계도 곧 뚫리는 것 아닐까 걱정하게 됩니다. 그런데 이더리움 창시자 비탈릭 부테린이 최근 내놓은 진단은 정반대였습니다. AI가 강해질수록 암호학이 끝나는 것이 아니라, 오히려 특정 구조로 더 단단하게...</description>
+  </item>
+  <item>
+    <title>테렌스 타오가 AI의 100쪽 수학 증명을 유독성 폐기물이라 부른 까닭</title>
+    <link>https://snowd-zk.github.io/zksnowd-research/posts/terence-tao-hard-fork/</link>
+    <guid>https://snowd-zk.github.io/zksnowd-research/posts/terence-tao-hard-fork/</guid>
+    <category>영지식증명 및 형식검증</category>
+    <description>AI가 수십 년 묵은 수학 난제를 단독으로 풀었다는 소식이 들려올 때마다 인간 수학자의 역할은 끝난 것 아니냐는 걱정이 앞섭니다. 그런데 필즈상 수상자인 테렌스 타오 UCLA 교수의 진단은 정반대였습니다. 진짜 위기는 AI의 계산력이 아니라, 통찰은 빠진 채 100쪽짜리 ...</description>
+  </item>
+  <item>
+    <title>이더리움 BN254 긴급 경고에 양자컴퓨터 없이 묶인 4.9억 달러 비상</title>
+    <link>https://snowd-zk.github.io/zksnowd-research/posts/ef-bn254-security-warning/</link>
+    <guid>https://snowd-zk.github.io/zksnowd-research/posts/ef-bn254-security-warning/</guid>
+    <category>영지식증명 및 형식검증</category>
+    <description>블록체인 암호가 뚫린다는 뉴스를 접하면 흔히 먼 미래의 양자컴퓨터부터 떠올리기 쉽습니다. 그런데 이더리움 재단 핵심 연구원들이 낸 긴급 보안 경고를 뜯어보니, 영지식증명(ZKP)의 대표 표준 곡선인 BN254 가 양자컴퓨터 없이 지금의 고전 컴퓨터 앞에서도 더 이상 안전하...</description>
+  </item>
+  <item>
     <title>NIST 양자내성암호 성명, 기존 RSA와 ECC 폐기 시한이 더 빨라집니다</title>
     <link>https://snowd-zk.github.io/zksnowd-research/posts/nist-pqc-security-statement/</link>
     <guid>https://snowd-zk.github.io/zksnowd-research/posts/nist-pqc-security-statement/</guid>

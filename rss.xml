@@ -6,6 +6,20 @@
   <description>영지식증명(ZKP), 양자내성암호(PQC), 기관용 디지털자산 인프라 리포트를 분석하고 실무 시사점을 정리합니다.</description>
   <language>ko-KR</language>
   <item>
+    <title>양자내성암호 아직 먼 일일까? 싱가포르 은행과 결제망은 2027년 6월이 첫 시한입니다</title>
+    <link>https://snowd-zk.github.io/zksnowd-research/posts/mas-quantum-safe-migration/</link>
+    <guid>https://snowd-zk.github.io/zksnowd-research/posts/mas-quantum-safe-migration/</guid>
+    <category>양자내성암호 및 시스템 보안</category>
+    <description>양자컴퓨터가 상용화되려면 아직 몇 년은 더 걸릴 텐데 벌써 보안 시스템을 바꿀 필요가 있을까 싶은 분들이 많습니다. 하지만 싱가포르 통화청(MAS)은 대형 은행과 국가 결제망에 2027년 6월까지 양자내성암호(PQC) 전환 계획서를 내라고 못 박았습니다. 은행과 간편결제 ...</description>
+  </item>
+  <item>
+    <title>영지식증명 은행 결제에서 150억 수신처는 숨기고 보낸 은행만 공개하는 이유</title>
+    <link>https://snowd-zk.github.io/zksnowd-research/posts/banca-ditalia-zkp-interbank/</link>
+    <guid>https://snowd-zk.github.io/zksnowd-research/posts/banca-ditalia-zkp-interbank/</guid>
+    <category>영지식증명 및 형식검증</category>
+    <description>은행 간 거액 결제에 블록체인을 도입하자는 목소리가 크지만, 정작 시중은행들은 선뜻 나서지 못합니다. 누구에게 얼마를 보냈는지 경쟁 은행에 실시간으로 노출되면 영업 비밀과 자금 사정이 고스란히 드러나기 때문입니다. 이탈리아 중앙은행 연구진이 내놓은 해법은 보낸 은행은 공개...</description>
+  </item>
+  <item>
     <title>양자컴퓨터가 21초 만에 지갑 열쇠를 복제하면 이더리움 12초 블록도 뚫립니다</title>
     <link>https://snowd-zk.github.io/zksnowd-research/posts/google-quantum-ecc-21s-attack/</link>
     <guid>https://snowd-zk.github.io/zksnowd-research/posts/google-quantum-ecc-21s-attack/</guid>

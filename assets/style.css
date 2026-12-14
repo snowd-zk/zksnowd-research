@@ -206,6 +206,17 @@ main.workspace { padding: 44px 0 96px; min-width: 0; }
 }
 .col-main h2 a, .col-main h3 a { color: var(--ink); }
 .col-main p { margin: 5px 0 0; font-size: 14px; line-height: 1.55; color: var(--muted); }
+.ledger-actions { margin-top: 8px; }
+.ledger-deep-link {
+  display: inline-block;
+  font: 600 11.5px/1.2 var(--font-mono);
+  color: var(--ink);
+  border: 1px solid var(--rule-strong);
+  border-radius: 2px;
+  padding: 4px 9px;
+  background: var(--bg);
+}
+.ledger-deep-link:hover { background: var(--ink); color: var(--bg); text-decoration: none; }
 .col-time { font: 400 12px var(--font-mono); color: var(--faint); text-align: right; }
 
 /* Monograph Article Page */
@@ -270,6 +281,49 @@ main.workspace { padding: 44px 0 96px; min-width: 0; }
 .prose code { font-family: var(--font-mono); font-size: 0.88em; }
 .prose img { max-width: 100%; height: auto; border: 1px solid var(--rule); display: block; margin: 1.6em auto; }
 .prose hr { border: 0; border-top: 1px solid var(--rule); margin: 2.4em 0; }
+
+/* Tistory Deep-Dive CTA Callout */
+.deep-dive-callout {
+  margin-top: 34px;
+  padding: 20px 22px;
+  border: 1.5px solid var(--rule-strong);
+  border-radius: 2px;
+  background: var(--surface);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+.deep-dive-copy { min-width: 0; }
+.deep-dive-eyebrow {
+  display: block;
+  font: 600 10.5px/1.2 var(--font-mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.deep-dive-title { font: 700 16px/1.4 var(--font-head); color: var(--ink); margin: 0 0 4px; }
+.deep-dive-sub { font: 400 13.5px/1.55 var(--font-body); color: var(--muted); margin: 0; }
+.deep-dive-btn {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 18px;
+  background: var(--ink);
+  color: var(--bg);
+  border: 1.5px solid var(--rule-strong);
+  border-radius: 2px;
+  font: 700 13.5px/1.2 var(--font-head);
+  white-space: nowrap;
+}
+.deep-dive-btn:hover { background: var(--bg); color: var(--ink); text-decoration: none; }
+@media (max-width: 640px) {
+  .deep-dive-callout { flex-direction: column; align-items: stretch; }
+  .deep-dive-btn { width: 100%; }
+}
 
 /* Specification Footer Boxes */
 .spec-section { margin-top: 40px; border-top: 1px solid var(--rule); padding-top: 22px; }

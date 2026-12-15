@@ -1,10 +1,36 @@
 # zkSnowD Research
 
-> 영지식증명(ZKP), 양자내성암호(PQC), 기관용 디지털자산 인프라 리포트를 분석하고 실무 시사점을 정리합니다.
+> 디지털자산, 암호화폐, 준비금증명(PoR), CBDC, 양자내성암호(PQC), 다자간연산(MPC) 및 영지식증명(ZKP) 원문을 분석하고 실무 아키텍처 시사점을 정리합니다.
 
-- Author: zkSnowD (Cryptography & Financial Security Researcher (Ph.D. Candidate))
+- Author: zkSnowD (SeolRyong Kim) (Principal Researcher & Ph.D. Candidate)
 - Full Archive Context: https://snowd-zk.github.io/zksnowd-research/llms-full.txt
 - Researcher Profile: https://snowd-zk.github.io/zksnowd-research/about/
+
+## Core Research Interests
+
+- 디지털자산 및 암호화폐 인프라 (Digital Assets & Cryptocurrency Infrastructure)
+- 영지식 기반 준비금증명 및 상시 잔고대사 (Proof of Reserves · zk-PoR)
+- 중앙은행 디지털화폐 및 기관용 결제 (CBDC & Tokenized Deposits)
+- 양자내성암호 및 암호 민첩성 (Post-Quantum Cryptography · PQC)
+- 다자간연산 및 임계서명 지갑 보안 (Multi-Party Computation · MPC)
+- 영지식증명 및 하드웨어 신뢰실행환경 (ZKP & Confidential Computing · TEE)
+
+## Credentials & Recognition
+
+- [2026] 한국인터넷진흥원(KISA) 표창 — 블록체인 기술 및 산업 발전 기여 공로
+- [2023–현재] 수석연구원 (Principal Researcher) — 영지식증명, 준비금증명 및 디지털자산 보안 국가 R&D 총괄·기획
+- [현재] 암호학 및 금융보안 박사과정 (Ph.D. Candidate) — 양자내성암호(PQC), 다자간연산(MPC), 영지식증명(ZKP) 및 기관 디지털자산 보안 연구
+
+## Selected R&D Projects
+
+- [2026 | PoR · Digital Asset] 영지식증명(ZKP) 기반 디지털자산(가상자산, STO, RWA, 스테이블코인) 상시 잔고대사 및 준비금증명 상용 솔루션 개발 (수석연구원 (PM))
+- [2026 | ZKP · Confidential AI] 금융 및 디지털자산 산업 적용을 위한 Confidential GPU, TEE, ZKP 결합 신뢰 실행 플랫폼 기획 (수석연구원 (아키텍처 기획))
+- [2023–2026 | TEE · Distributed Crypto] 하드웨어 기반 신뢰계산환경(TEE) 및 분산 데이터 보호 표준 프로토콜 연구개발 (수석연구원 (사업·기술 총괄))
+- [2023–2025 | Scalability · Protocol] 고성능 및 대용량 블록체인 트랜잭션 확장성 보장 프로토콜 기술개발 (수석연구원 (PM))
+- [2024 | ZKP · Applied Crypto] 영지식증명 응용 온·오프라인 비밀투표 시스템 고도화 및 블록체인·AI 상호보완 보안 기술 연구 (수석연구원 (PM · 기획))
+- [2023 | STO · Regulation] 블록체인 기반 토큰증권(STO) 발행·유통 활용사례 및 규제 정합성 연구 (수석연구원 (PM))
+- [2023 | Wallet · Signature] 민간 디지털지갑 안전성 세부 평가 기준 마련 및 차세대 전자서명(FIDO·블록체인) 보안성 평가 기준 연구 (선임연구원 (PM))
+- [2022 | Digital Asset · Standard] 안전한 디지털자산(NFT) 이용 및 거래 신뢰성 확보를 위한 보안 표준화 방안 연구 (연구원 (PM))
 
 ## 01 / ZKP — 영지식증명 및 형식검증
 

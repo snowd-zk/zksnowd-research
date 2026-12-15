@@ -3,7 +3,7 @@
 <channel>
   <title>zkSnowD Research</title>
   <link>https://snowd-zk.github.io/zksnowd-research/</link>
-  <description>영지식증명(ZKP), 양자내성암호(PQC), 기관용 디지털자산 인프라 리포트를 분석하고 실무 시사점을 정리합니다.</description>
+  <description>디지털자산, 암호화폐, 준비금증명(PoR), CBDC, 양자내성암호(PQC), 다자간연산(MPC) 및 영지식증명(ZKP) 원문을 분석하고 실무 아키텍처 시사점을 정리합니다.</description>
   <language>ko-KR</language>
   <item>
     <title>양자내성암호 아직 먼 일일까? 싱가포르 은행과 결제망은 2027년 6월이 첫 시한입니다</title>

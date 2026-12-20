@@ -19,8 +19,6 @@
 ## Scope, Contact & Independent Research Notice (경계·접점)
 
 - Canonical Section: https://snowd-zk.github.io/zksnowd-research/#boundaries
-- Accepted Requests: 기고(매체 칼럼·1차 원문 해설), 강연·인터뷰(세미나·학회·언론 팩트 확인), 교육(대학·공공기관·실무자 강의), 기타 연구 문의(오류 제보·인용 확인·학술 교류). 모든 요청은 회사 규정 확인 후 회신.
-- Not Accepted: 상업 자문·컨설팅·투자 문의, 특정 프로젝트·토큰·상품 의견 요청, 소속 회사의 제품·계약 문의는 받지 않음.
 - Contact Channels: LinkedIn 메시지 (https://www.linkedin.com/in/zksnowd/) · 이메일: 전용 이메일 개설 시 기재 / 현재 LinkedIn
 - Independent Research Notice: 이 사이트의 글과 3D 전시는 개인 자격으로 작성한 연구 기록이며 소속 회사의 공식 입장이 아님. 공개된 1차 원문에 근거하며 원문 사실과 개인 해석을 구분함. 투자·법률·보안 감사 의견이 아님.
 

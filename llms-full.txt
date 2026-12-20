@@ -1,12 +1,12 @@
 # zkSnowD Research — Full Canonical Research Corpus
-Author: zkSnowD (SeolRyong Kim) (Principal Researcher & Ph.D. Candidate)
+Author: zkSnowD (Principal Researcher & Ph.D. Candidate · Cryptography & Financial Security)
 
 ================================================================================
 TITLE: 양자내성암호 아직 먼 일일까? 싱가포르 은행과 결제망은 2027년 6월이 첫 시한입니다
 PILLAR: 양자내성암호 및 시스템 보안 (02 / PQC)
 DATE: 2026-12-15
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/mas-quantum-safe-migration/
-CITATION: zkSnowD (SeolRyong Kim). (2026-12-15). 양자내성암호 아직 먼 일일까? 싱가포르 은행과 결제망은 2027년 6월이 첫 시한입니다. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/mas-quantum-safe-migration/
+CITATION: zkSnowD. (2026-12-15). 양자내성암호 아직 먼 일일까? 싱가포르 은행과 결제망은 2027년 6월이 첫 시한입니다. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/mas-quantum-safe-migration/
 TAGS: 양자내성암호, PQC, 싱가포르통화청, MAS, 양자컴퓨터, 선수집후해독, HNDL, 지급결제, 핀테크, 디지털자산, 커스터디, 토큰증권, 암호민첩성, 영지식증명, ZKP, 블록체인보안
 
 양자컴퓨터가 상용화되려면 아직 몇 년은 더 걸릴 텐데 벌써 보안 시스템을 바꿀 필요가 있을까 싶은 분들이 많습니다.
@@ -123,7 +123,7 @@ TITLE: 영지식증명 은행 결제에서 150억 수신처는 숨기고 보낸 
 PILLAR: 영지식증명 및 형식검증 (01 / ZKP)
 DATE: 2026-12-13
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/banca-ditalia-zkp-interbank/
-CITATION: zkSnowD (SeolRyong Kim). (2026-12-13). 영지식증명 은행 결제에서 150억 수신처는 숨기고 보낸 은행만 공개하는 이유. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/banca-ditalia-zkp-interbank/
+CITATION: zkSnowD. (2026-12-13). 영지식증명 은행 결제에서 150억 수신처는 숨기고 보낸 은행만 공개하는 이유. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/banca-ditalia-zkp-interbank/
 TAGS: 영지식증명, ZKP, zkSNARK, 이탈리아중앙은행, 도매형CBDC, wCBDC, 예금토큰, 선택적공개, 규제형기밀성, 포세이돈해시, 블록체인결제, 프라이버시, 암호민첩성, 토큰증권, 디지털자산
 
 은행 간 거액 결제에 블록체인을 도입하자는 목소리가 크지만, 정작 시중은행들은 선뜻 나서지 못합니다.
@@ -234,7 +234,7 @@ TITLE: 양자컴퓨터가 21초 만에 지갑 열쇠를 복제하면 이더리�
 PILLAR: 양자내성암호 및 시스템 보안 (02 / PQC)
 DATE: 2026-12-10
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/google-quantum-ecc-21s-attack/
-CITATION: zkSnowD (SeolRyong Kim). (2026-12-10). 양자컴퓨터가 21초 만에 지갑 열쇠를 복제하면 이더리움 12초 블록도 뚫립니다. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/google-quantum-ecc-21s-attack/
+CITATION: zkSnowD. (2026-12-10). 양자컴퓨터가 21초 만에 지갑 열쇠를 복제하면 이더리움 12초 블록도 뚫립니다. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/google-quantum-ecc-21s-attack/
 TAGS: 양자컴퓨터, 구글퀀텀AI, 비트코인, 이더리움, 양자내성암호, PQC, 타원곡선암호, secp256k1, 온스펜드공격, 암호민첩성, CryptoAgility, 블록체인보안, 전자서명, 디지털자산, 쇼어알고리즘
 
 그동안 코인 투자자들 사이에서는 지갑 주소를 한 번만 쓰고 버리거나 블록이 12초 만에 닫히는 이더리움을 쓰면 양자컴퓨터가 등장해도 송금 도중에는 안전하다는 믿음이 있었습니다.
@@ -328,7 +328,7 @@ TITLE: AI가 암호학을 끝낼까? 비탈릭 부테린이 짚은 생존 공식
 PILLAR: 양자내성암호 및 시스템 보안 (02 / PQC)
 DATE: 2026-12-09
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/vitalik-crypto-longterm-prediction/
-CITATION: zkSnowD (SeolRyong Kim). (2026-12-09). AI가 암호학을 끝낼까? 비탈릭 부테린이 짚은 생존 공식 5가지. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/vitalik-crypto-longterm-prediction/
+CITATION: zkSnowD. (2026-12-09). AI가 암호학을 끝낼까? 비탈릭 부테린이 짚은 생존 공식 5가지. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/vitalik-crypto-longterm-prediction/
 TAGS: 비탈릭부테린, 암호학, AI수학, 이더리움, 양자내성암호, PQC, 격자암호, 해시서명, 암호민첩성, CryptoAgility, P대NP, 타원곡선암호, 정보보안, 사이버보안
 
 AI가 수학 난제를 척척 풀어내는 뉴스를 볼 때마다, 우리가 쓰는 암호 체계도 곧 뚫리는 것 아닐까 걱정하게 됩니다.
@@ -417,7 +417,7 @@ TITLE: 테렌스 타오가 AI의 100쪽 수학 증명을 유독성 폐기물이�
 PILLAR: 영지식증명 및 형식검증 (01 / ZKP)
 DATE: 2026-12-07
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/terence-tao-hard-fork/
-CITATION: zkSnowD (SeolRyong Kim). (2026-12-07). 테렌스 타오가 AI의 100쪽 수학 증명을 유독성 폐기물이라 부른 까닭. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/terence-tao-hard-fork/
+CITATION: zkSnowD. (2026-12-07). 테렌스 타오가 AI의 100쪽 수학 증명을 유독성 폐기물이라 부른 까닭. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/terence-tao-hard-fork/
 TAGS: 테렌스타오, TerenceTao, AI수학, 하드포크, HardFork, 필즈상, 굿하트의법칙, 빅테크, 오픈AI, 앤스로픽, 동료심사, 거대수학, 수학연구, AI시대
 
 AI가 수십 년 묵은 수학 난제를 단독으로 풀었다는 소식이 들려올 때마다 인간 수학자의 역할은 끝난 것 아니냐는 걱정이 앞섭니다.
@@ -579,7 +579,7 @@ TITLE: 이더리움 BN254 긴급 경고에 양자컴퓨터 없이 묶인 4.9억 
 PILLAR: 영지식증명 및 형식검증 (01 / ZKP)
 DATE: 2026-12-07
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/ef-bn254-security-warning/
-CITATION: zkSnowD (SeolRyong Kim). (2026-12-07). 이더리움 BN254 긴급 경고에 양자컴퓨터 없이 묶인 4.9억 달러 비상. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/ef-bn254-security-warning/
+CITATION: zkSnowD. (2026-12-07). 이더리움 BN254 긴급 경고에 양자컴퓨터 없이 묶인 4.9억 달러 비상. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/ef-bn254-security-warning/
 TAGS: 이더리움, BN254, 이더리움재단, 영지식증명, ZKP, zkSNARK, zkSTARK, BLS12381, 토네이도캐시, 블록체인보안, 암호민첩성, CryptoAgility, 스마트컨트랙트, 롤업, 디지털자산
 
 블록체인 암호가 뚫린다는 뉴스를 접하면 흔히 먼 미래의 양자컴퓨터부터 떠올리기 쉽습니다.
@@ -730,7 +730,7 @@ TITLE: NIST 양자내성암호 성명, 기존 RSA와 ECC 폐기 시한이 더 �
 PILLAR: 양자내성암호 및 시스템 보안 (02 / PQC)
 DATE: 2026-12-05
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/nist-pqc-security-statement/
-CITATION: zkSnowD (SeolRyong Kim). (2026-12-05). NIST 양자내성암호 성명, 기존 RSA와 ECC 폐기 시한이 더 빨라집니다. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/nist-pqc-security-statement/
+CITATION: zkSnowD. (2026-12-05). NIST 양자내성암호 성명, 기존 RSA와 ECC 폐기 시한이 더 빨라집니다. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/nist-pqc-security-statement/
 TAGS: 양자내성암호, PQC, NIST, NSA, Anthropic, 초지능, 암호보안, 사이버보안, 암호민첩성, CryptoAgility, MLKEM, MLDSA, RSA, ECC, 정보보안
 
 최근 앤스로픽(Anthropic)의 암호 연구와 미국 국가안보국(NSA)의 즉시 조치 권고가 잇따라 나오면서, 양자내성암호(PQC) 표준마저 AI에 뚫린 것 아니냐는 우려가 빠르게 퍼졌습니다.
@@ -876,7 +876,7 @@ TITLE: 비트코인 양자컴퓨터에 뚫릴까? 이미 노출된 626만 BTC와
 PILLAR: 양자내성암호 및 시스템 보안 (02 / PQC)
 DATE: 2026-12-05
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/chaincode-bitcoin-quantum/
-CITATION: zkSnowD (SeolRyong Kim). (2026-12-05). 비트코인 양자컴퓨터에 뚫릴까? 이미 노출된 626만 BTC와 소각 딜레마. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/chaincode-bitcoin-quantum/
+CITATION: zkSnowD. (2026-12-05). 비트코인 양자컴퓨터에 뚫릴까? 이미 노출된 626만 BTC와 소각 딜레마. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/chaincode-bitcoin-quantum/
 TAGS: 비트코인, 양자컴퓨터, 양자내성암호, PQC, ChaincodeLabs, BIP360, 사토시코인, 쇼어알고리즘, 비트코인보안, 암호화폐, 디지털자산, 콜드월렛, UTXO, STARK, 블록체인, 암호민첩성, CryptoAgility
 
 구글과 IBM이 새로운 양자 칩 소식을 발표할 때마다, 비트코인이 곧 양자컴퓨터에 뚫리는 것 아니냐는 불안이 고개를 듭니다.
@@ -1050,7 +1050,7 @@ TITLE: 리만 가설 1,700만 줄 AI 증명에도 수학자가 이제 시작이�
 PILLAR: 영지식증명 및 형식검증 (01 / ZKP)
 DATE: 2026-12-04
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/riemann-hypothesis-ai-math-attitude/
-CITATION: zkSnowD (SeolRyong Kim). (2026-12-04). 리만 가설 1,700만 줄 AI 증명에도 수학자가 이제 시작이라 말한 이유. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/riemann-hypothesis-ai-math-attitude/
+CITATION: zkSnowD. (2026-12-04). 리만 가설 1,700만 줄 AI 증명에도 수학자가 이제 시작이라 말한 이유. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/riemann-hypothesis-ai-math-attitude/
 TAGS: 리만가설, AI수학, 이승재교수, 과학을보다, 클로드, Lean, 형식검증, 소수, 밀레니엄난제, AI시대공부법, 수학적사고, 코어근육, AI활용
 
 AI가 167년 동안 풀리지 않던 수학 최대 난제 리만 가설을 풀었다는 소식에, 이제 인간 수학자가 할 일은 끝난 것 아니냐는 걱정이 쏟아집니다.
@@ -1224,7 +1224,7 @@ TITLE: AI 코드 검증하다 19% 더 느려진 이유? 수학적 증명과 영�
 PILLAR: 영지식증명 및 형식검증 (01 / ZKP)
 DATE: 2026-12-03
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/prove-thoroughly-verify-easily/
-CITATION: zkSnowD (SeolRyong Kim). (2026-12-03). AI 코드 검증하다 19% 더 느려진 이유? 수학적 증명과 영지식증명의 해법. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/prove-thoroughly-verify-easily/
+CITATION: zkSnowD. (2026-12-03). AI 코드 검증하다 19% 더 느려진 이유? 수학적 증명과 영지식증명의 해법. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/prove-thoroughly-verify-easily/
 TAGS: 증명과검증, AI검증병목, AI코딩, 형식검증, 영지식증명, ZKP, zkSNARK, zkML, FlashProve, Lean4, 드브루인기준, 소프트웨어공학, AI신뢰, 기밀컴퓨팅
 
 AI 코딩 도우미로 10초 만에 코드 500줄을 뽑아냈는데, 어디가 미묘하게 틀렸는지 찾다가 두 시간을 통째로 날린 적이 있으신가요?
@@ -1514,7 +1514,7 @@ TITLE: 양자내성암호(PQC) NSA 즉시조치 권고는 암호 폐기가 아�
 PILLAR: 양자내성암호 및 시스템 보안 (02 / PQC)
 DATE: 2026-12-03
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/nsa-pqc-immediate-action/
-CITATION: zkSnowD (SeolRyong Kim). (2026-12-03). 양자내성암호(PQC) NSA 즉시조치 권고는 암호 폐기가 아니라 6단계 점검입니다. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/nsa-pqc-immediate-action/
+CITATION: zkSnowD. (2026-12-03). 양자내성암호(PQC) NSA 즉시조치 권고는 암호 폐기가 아니라 6단계 점검입니다. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/nsa-pqc-immediate-action/
 TAGS: 양자내성암호, PQC, NSA, CNSA2, 암호전환, TLS13, MLKEM, MLDSA, 정보보안, 사이버보안, 블록체인, 양자컴퓨터, 암호화
 
 미국 국가안보국(NSA)이 '즉시 조치(Immediate Actions)'라는 제목의 양자내성암호(PQC) 권고문을 발표하자, 지금 쓰는 암호가 당장 뚫린 것인지 묻는 목소리가 커졌습니다.
@@ -1647,7 +1647,7 @@ TITLE: 이더리움 위 도매용 CBDC, 스위스중앙은행이 경고한 뱅�
 PILLAR: 스테이블코인 및 기관 화폐 (03 / CBDC)
 DATE: 2026-12-02
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/snb-public-blockchain-wcbdc/
-CITATION: zkSnowD (SeolRyong Kim). (2026-12-02). 이더리움 위 도매용 CBDC, 스위스중앙은행이 경고한 뱅크런과 비상 탈출구. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/snb-public-blockchain-wcbdc/
+CITATION: zkSnowD. (2026-12-02). 이더리움 위 도매용 CBDC, 스위스중앙은행이 경고한 뱅크런과 비상 탈출구. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/snb-public-blockchain-wcbdc/
 TAGS: 도매용CBDC, wCBDC, CBDC, 스위스중앙은행, SNB, 이더리움, 퍼블릭블록체인, 스테이블코인, 예금토큰, 토큰화, RWA, 영지식증명, ZKP, 완전동형암호, FHE, 프라이버시, 디지털자산
 
 중앙은행이 이더리움 같은 퍼블릭 블록체인에 직접 돈을 발행하면 어떤 일이 벌어질까요?
@@ -1779,7 +1779,7 @@ TITLE: 토큰증권 거래소까지 열렸는데 유럽 14개국 중 7곳만 소
 PILLAR: 토큰증권 및 디지털자산 법제 (04 / STO)
 DATE: 2026-12-02
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/bocconi-tokenised-securities-law/
-CITATION: zkSnowD (SeolRyong Kim). (2026-12-02). 토큰증권 거래소까지 열렸는데 유럽 14개국 중 7곳만 소유권을 인정합니다. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/bocconi-tokenised-securities-law/
+CITATION: zkSnowD. (2026-12-02). 토큰증권 거래소까지 열렸는데 유럽 14개국 중 7곳만 소유권을 인정합니다. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/bocconi-tokenised-securities-law/
 TAGS: 토큰증권, STO, 토큰화금융상품, 토큰화, RWA, 유럽금융규제, DLT파일럿규정, MiCAR, 독일eWpG, 프랑스DEEP, 이탈리아핀테크칙령, 영국디지털자산법, 선의취득, 영지식증명, ZKP, 디지털자산
 
 유럽연합(EU)은 블록체인 기반 토큰증권 거래소까지 법으로 열어 두었지만, 정작 유럽 14개국 중 절반만 그 토큰의 법적 소유권을 인정합니다.
@@ -1930,7 +1930,7 @@ TITLE: 온체인 볼트 960억 달러 시장에서 코드보다 무서운 76%의
 PILLAR: 실물연계자산 및 기관 온체인 금융 (05 / RWA)
 DATE: 2026-12-01
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/onchain-vaults-twoprime/
-CITATION: zkSnowD (SeolRyong Kim). (2026-12-01). 온체인 볼트 960억 달러 시장에서 코드보다 무서운 76%의 진짜 약점. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/onchain-vaults-twoprime/
+CITATION: zkSnowD. (2026-12-01). 온체인 볼트 960억 달러 시장에서 코드보다 무서운 76%의 진짜 약점. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/onchain-vaults-twoprime/
 TAGS: 온체인볼트, OnchainVaults, RWA, 실물연계자산, 디파이, DeFi, Morpho, 토큰화, 토큰화국채, 사모신용, 코인베이스, 스테이블코인, GENIUS법안, SEC규제, 리스크큐레이터, ERC4626
 
 토큰화 국채나 사모신용에 투자하는 온체인 볼트 이야기가 빠르게 늘고 있습니다.
@@ -2054,7 +2054,7 @@ TITLE: 앤스로픽 FlashProve로 AI 바꿔치기 막을까? 400B 모델 17초 �
 PILLAR: 영지식증명 및 형식검증 (01 / ZKP)
 DATE: 2026-12-01
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/anthropic-flashprove/
-CITATION: zkSnowD (SeolRyong Kim). (2026-12-01). 앤스로픽 FlashProve로 AI 바꿔치기 막을까? 400B 모델 17초 검증. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/anthropic-flashprove/
+CITATION: zkSnowD. (2026-12-01). 앤스로픽 FlashProve로 AI 바꿔치기 막을까? 400B 모델 17초 검증. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/anthropic-flashprove/
 TAGS: 앤스로픽, Anthropic, FlashProve, 영지식증명, ZKP, zkSNARK, zkML, 검증가능한AI, LLM보안, AI모델검증, Llama4, MoE, Lean4, 형식검증, 양자내성암호, AI인프라
 
 비싼 프론티어 AI API를 결제해 쓰고 있는데, 중개 서버가 몰래 싼 모델로 바꿔치기해도 응답 텍스트만 봐서는 알 방법이 없습니다.
@@ -2197,7 +2197,7 @@ TITLE: 영지식증명(ZKP)이 15배 싸지자 은행과 구글이 먼저 움직
 PILLAR: 영지식증명 및 형식검증 (01 / ZKP)
 DATE: 2026-11-30
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/zk-industry-report-2026/
-CITATION: zkSnowD (SeolRyong Kim). (2026-11-30). 영지식증명(ZKP)이 15배 싸지자 은행과 구글이 먼저 움직였습니다. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/zk-industry-report-2026/
+CITATION: zkSnowD. (2026-11-30). 영지식증명(ZKP)이 15배 싸지자 은행과 구글이 먼저 움직였습니다. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/zk-industry-report-2026/
 TAGS: 영지식증명, ZKP, zkVM, 실시간증명, 신뢰세금, 양자내성암호, 디지털신원, 프라이빗결제, 토큰화예금, 검증가능한AI, 이더리움, Succinct, 블록체인, AI보안, 프라이버시기술
 
 생성형 AI가 만든 가짜 신분증과 딥페이크로 진위를 가리는 비용이 치솟고 있습니다.
@@ -2312,7 +2312,7 @@ TITLE: 기관 블록체인 상용화를 막는 진짜 벽과 마스터카드 5�
 PILLAR: 실물연계자산 및 기관 온체인 금융 (05 / RWA)
 DATE: 2026-11-30
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/mastercard-sei-institutional-blockchain/
-CITATION: zkSnowD (SeolRyong Kim). (2026-11-30). 기관 블록체인 상용화를 막는 진짜 벽과 마스터카드 5단계 기준. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/mastercard-sei-institutional-blockchain/
+CITATION: zkSnowD. (2026-11-30). 기관 블록체인 상용화를 막는 진짜 벽과 마스터카드 5단계 기준. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/mastercard-sei-institutional-blockchain/
 TAGS: 기관블록체인, 마스터카드, Mastercard, Sei, 블록체인도입, 거버넌스, 스테이블코인, 토큰화, RWA, 디지털자산, 결제인프라, 예금토큰, 에이전틱커머스, 영지식증명, ZKP
 
 금융권마다 블록체인 파일럿 소식은 넘치는데, 정작 본사업(프로덕션)까지 올라간 사례는 왜 손에 꼽을까요?
@@ -2435,7 +2435,7 @@ TITLE: 토큰화 담보의 4가지 간극 — MAS 가디언 프레임워크 v1.0
 PILLAR: 실물연계자산 및 기관 온체인 금융 (05 / RWA)
 DATE: 2026-11-29
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/mas-guardian-tokenised-collateral/
-CITATION: zkSnowD (SeolRyong Kim). (2026-11-29). 토큰화 담보의 4가지 간극 — MAS 가디언 프레임워크 v1.0 핵심 정리. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/mas-guardian-tokenised-collateral/
+CITATION: zkSnowD. (2026-11-29). 토큰화 담보의 4가지 간극 — MAS 가디언 프레임워크 v1.0 핵심 정리. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/mas-guardian-tokenised-collateral/
 TAGS: 토큰화담보, RWA, MAS, 결제최종성, 담보권, 토큰증권
 
 싱가포르 통화청(MAS)이 소집한 가디언 토큰화 담보 작업반이 「Guardian Tokenised Collateral Framework」 v1.0을 2026년 11월 19일 공개했다. 42쪽, 11개 기관이 참여한 이 보고서의 핵심 결론은 명확하다. 토큰을 옮겼다고 담보가 옮겨진 것은 아니라는 것이다. 기술적으로 "됐다"와 법적·시장적으로 "됐다" 사이에 놓인 4가지 간극, 그리고 보고서가 제시하는 8단계 점검표와 실행 권고를 정리한다.
@@ -2507,7 +2507,7 @@ TITLE: 디지털자산법안 전문 분석: 업종 인가·스테이블코인·I
 PILLAR: 토큰증권 및 디지털자산 법제 (04 / STO)
 DATE: 2026-11-29
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/kpmg-digital-asset-act/
-CITATION: zkSnowD (SeolRyong Kim). (2026-11-29). 디지털자산법안 전문 분석: 업종 인가·스테이블코인·ICO·무과실책임 핵심 정리. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/kpmg-digital-asset-act/
+CITATION: zkSnowD. (2026-11-29). 디지털자산법안 전문 분석: 업종 인가·스테이블코인·ICO·무과실책임 핵심 정리. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/kpmg-digital-asset-act/
 TAGS: 디지털자산법, 원화스테이블코인, 디지털지급토큰, 거래소지정제, ICO, 무과실책임
 
 금융위원회가 2026년 11월 24일 「디지털자산산업의 혁신과 이용자 보호에 관한 법률」(디지털자산법안) 제정안의 입법 추진방안을 발표했다. 이 법안은 기존에 자금세탁 방지(특금법)와 이용자 보호(가상자산이용자보호법)로 이원화돼 있던 규제를 산업·시장·이용자 세 축으로 재편하는 최초의 통합 규율체계다. 원화 스테이블코인 발행 허용, 국내 ICO 허용, 업종별 인가·등록제, 거래소 소유 제한, 무과실 손해배상이 핵심이며, 거래소 중심이던 시장이 기능별 전문 사업자 체제로 전환된다.
@@ -2734,7 +2734,7 @@ TITLE: 토큰화 주식 샀는데 주주가 아니라고? IOSCO가 밝힌 93.8%�
 PILLAR: 실물연계자산 및 기관 온체인 금융 (05 / RWA)
 DATE: 2026-11-29
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/iosco-tokenization-2026/
-CITATION: zkSnowD (SeolRyong Kim). (2026-11-29). 토큰화 주식 샀는데 주주가 아니라고? IOSCO가 밝힌 93.8%의 함정. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/iosco-tokenization-2026/
+CITATION: zkSnowD. (2026-11-29). 토큰화 주식 샀는데 주주가 아니라고? IOSCO가 밝힌 93.8%의 함정. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/iosco-tokenization-2026/
 TAGS: 토큰화, RWA, 토큰증권, STO, IOSCO, 토큰화주식, 예금토큰, 토큰화MMF, 디지털자산, 실물연계자산, 금융자산토큰화
 
 토큰화 주식을 샀다면 그 회사의 주주가 된 걸까요? 대부분은 아닙니다.
@@ -2836,7 +2836,7 @@ TITLE: 디지털자산 기본법 핵심 정리, 거래소 지분 제한보다 �
 PILLAR: 스테이블코인 및 기관 화폐 (03 / CBDC)
 DATE: 2026-11-29
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/digital-asset-basic-act-briefing/
-CITATION: zkSnowD (SeolRyong Kim). (2026-11-29). 디지털자산 기본법 핵심 정리, 거래소 지분 제한보다 무서운 5가지 조문. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/digital-asset-basic-act-briefing/
+CITATION: zkSnowD. (2026-11-29). 디지털자산 기본법 핵심 정리, 거래소 지분 제한보다 무서운 5가지 조문. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/digital-asset-basic-act-briefing/
 TAGS: 디지털자산기본법, 디지털자산법, 금융위원회, 스테이블코인, 원화스테이블코인, 디지털지급토큰, DeFi, 가상자산규제, 거래소지분제한, 해킹무과실책임, 최선집행의무, 전업주의, 블록체인, 암호화폐, 정책브리핑
 
 요즘 코인 뉴스를 보면 온통 **'거래소 대주주 지분 20% 제한'** 이야기뿐입니다.
@@ -2970,7 +2970,7 @@ TITLE: Google이 공개한 'migrate-to-rust' 살펴보기 - 오래된 코드를 
 PILLAR: 양자내성암호 및 시스템 보안 (02 / PQC)
 DATE: 2026-11-28
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/google-migrate-to-rust/
-CITATION: zkSnowD (SeolRyong Kim). (2026-11-28). Google이 공개한 'migrate-to-rust' 살펴보기 - 오래된 코드를 Rust로 옮겨 주는 AI 에이전트 스킬. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/google-migrate-to-rust/
+CITATION: zkSnowD. (2026-11-28). Google이 공개한 'migrate-to-rust' 살펴보기 - 오래된 코드를 Rust로 옮겨 주는 AI 에이전트 스킬. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/google-migrate-to-rust/
 TAGS: 구글, Rust, 러스트, AI에이전트, 에이전트스킬, AI코딩, 레거시코드, 코드마이그레이션, 메모리안전성, PGO
 
 안녕하세요. 오늘은 Google의 GitHub 저장소에 올라온 **migrate-to-rust**라는 스킬을 소개합니다.

@@ -137,6 +137,13 @@ code,.mono{font-family:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;fon
 .sumcard{margin:18px 0 6px;padding:14px 16px;border-radius:16px;background:color-mix(in srgb,var(--acc) 9%,transparent)}
 .sumcard b{display:block;margin-bottom:3px;color:var(--acc);font-size:13.5px;font-weight:700}
 .sumcard p{margin:0;font-size:16.5px;font-weight:600;line-height:1.55}
+.bridge-card{margin:14px 0 8px;padding:15px 16px;border:1px solid var(--line);border-radius:16px;background:var(--pane)}
+.bridge-card b{display:block;margin-bottom:4px;color:var(--ink);font-size:15px;font-weight:700}
+.bridge-card p{margin:0 0 12px;color:var(--mute);font-size:14.5px;line-height:1.55}
+.bridge-btn{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:10px 14px;border-radius:12px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-size:14.5px;font-weight:600;text-decoration:none;line-height:1.35}
+.bridge-btn:hover{opacity:.9}
+.bridge-sub{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:8px;font-size:13.5px;color:var(--mute)}
+.bridge-sub a{display:inline-flex;align-items:center;min-height:44px;color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:3px}
 details.more{border-top:0;padding:4px 0 2px}
 details.more summary{color:var(--mute);font-size:14.5px;font-weight:600;min-height:36px;display:flex;align-items:center}
 details.more p{color:var(--mute);font-size:15px}
@@ -217,7 +224,7 @@ dt{color:var(--mute)}dd{margin:0}
     </dl>
   </details>
   <p class="note">장면 속 AES-128 라운드 값, SHA-256 지문, 장난감 RSA·디피–헬먼 숫자는 이 페이지가 직접 계산합니다.</p>
-  <p class="credit">만든 사람 zkSnowD (SeolRyong Kim) · <a href="https://snowd-zk.github.io/zksnowd-research/" target="_blank" rel="noopener noreferrer">zkSnowD Research</a></p>
+  <p class="credit">만든 사람 <span lang="en">zkSnowD</span> · <a href="../" target="_blank" rel="noopener noreferrer">zkSnowD Research</a> · <a href="../about/" target="_blank" rel="noopener noreferrer">About</a> · <a href="../#boundaries" target="_blank" rel="noopener noreferrer">경계·접점</a></p>
 </article>
 
 <style>
@@ -430,6 +437,18 @@ dt{color:var(--mute)}dd{margin:0}
       <details class="more"><summary>자세히 보기 · 표준과 계획의 세부</summary><p>NIST는 2024년 8월 ML-KEM(FIPS 203)·ML-DSA(FIPS 204)·SLH-DSA(FIPS 205)를 확정했고, 2025년 3월에는 예비 KEM으로 HQC를 골라 표준 작업을 하고 있습니다.</p><p>2026년 10월 확정된 전환 계획(NIST IR 8547)은 RSA·ECC처럼 양자에 약한 공개키를 2030년 이후 권장하지 않고(deprecated), 2035년 이후에는 금지(disallowed)합니다. 한국도 2035년까지 국가 주요 정보통신 기반시설을 PQC로 바꾸는 계획을 세웠고, 2026년에는 금융을 포함한 여러 분야에서 시범 전환을 했습니다. 하이브리드는 예를 들어 X25519 + ML-KEM 조합입니다.</p><p class="src">출처: NIST FIPS 203 · 204 · 205 (2024년 8월), NIST HQC 선정 발표 (2025년 3월), NIST IR 8547 최종본 (2026년 10월), KpqC 공모 결과 (2025년 1월)</p></details></div></li>
   </ol>
   <div class="sumcard"><b>한 문장 정리</b><p>양자내성암호는 잡음 섞인 격자 문제처럼 양자로도 풀기 어려운 새 수학으로 자물쇠를 바꾸는 일이며, 대가는 커진 키와 서명입니다.</p></div>
+  <aside class="bridge-card" aria-label="금융 적용 사례 읽기">
+    <b>개념을 봤다면 금융 적용 사례 읽기</b>
+    <p>양자내성암호 전환이 실제 은행과 결제망에 어떤 시한과 52배 서명 병목으로 들어왔는지 1차 원문으로 확인해 보세요.</p>
+    <a class="bridge-btn" href="../posts/mas-quantum-safe-migration/" target="_blank" rel="noopener noreferrer"><span>싱가포르 은행·결제망 2027년 6월 첫 시한</span><span aria-hidden="true">→</span></a>
+    <div class="bridge-sub">
+      <a href="../#start-here" target="_blank" rel="noopener noreferrer">대표 글 3편 보기 →</a>
+      <span aria-hidden="true">·</span>
+      <a href="../about/" target="_blank" rel="noopener noreferrer">연구자 소개(About) →</a>
+      <span aria-hidden="true">·</span>
+      <a href="../#boundaries" target="_blank" rel="noopener noreferrer">경계·접점 →</a>
+    </div>
+  </aside>
 </article>
 <article class="view" id="v-breakers" data-id="breakers">
   <p class="kick">정리</p>
@@ -444,6 +463,18 @@ dt{color:var(--mute)}dd{margin:0}
     <li data-dur="12" data-now="AI 시대에는 사람과 구현의 빈틈을 막고, 양자 시대에는 공개키를 PQC로 바꿉니다. 그리고 언제든 다시 바꿀 수 있게 설계합니다."><button type="button">그래서 무엇을 할까</button><div><p><b>AI 대비</b>: 길고 무작위한 비밀번호와 다중 인증(MFA), 부채널에 강한 구현, 검증된 난수 생성기.</p><p><b>양자 대비</b>: 키 교환과 서명을 ML-KEM·ML-DSA로, 우선 하이브리드로 바꿉니다. 대칭키는 AES-256을 씁니다.</p><p><b>교훈</b>: NIST 후보였던 SIKE는 2022년 일반 PC 한 대로 약 1시간 만에 깨졌습니다. 그래서 알고리즘을 쉽게 갈아 끼울 수 있게 설계하는 <b>암호 민첩성</b>(crypto-agility)이 중요합니다.</p></div></li>
   </ol>
   <div class="sumcard"><b>한 문장 정리</b><p>AI는 사람과 구현의 빈틈을, 양자 컴퓨터는 공개키의 수학을 노리므로, 대비책도 서로 다릅니다.</p></div>
+  <aside class="bridge-card" aria-label="금융 적용 사례 읽기">
+    <b>개념을 봤다면 금융 적용 사례 읽기</b>
+    <p>공개키 위협과 양자내성암호 전환이 실제 은행과 결제망에 어떤 시한으로 들어왔는지 1차 원문으로 확인해 보세요.</p>
+    <a class="bridge-btn" href="../posts/mas-quantum-safe-migration/" target="_blank" rel="noopener noreferrer"><span>싱가포르 은행·결제망 2027년 6월 첫 시한</span><span aria-hidden="true">→</span></a>
+    <div class="bridge-sub">
+      <a href="../#start-here" target="_blank" rel="noopener noreferrer">대표 글 3편 보기 →</a>
+      <span aria-hidden="true">·</span>
+      <a href="../about/" target="_blank" rel="noopener noreferrer">연구자 소개(About) →</a>
+      <span aria-hidden="true">·</span>
+      <a href="../#boundaries" target="_blank" rel="noopener noreferrer">경계·접점 →</a>
+    </div>
+  </aside>
 </article>
 
   </div>

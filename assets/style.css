@@ -643,6 +643,84 @@ main.workspace { padding: 44px 0 96px; min-width: 0; }
 }
 .coi-callout strong { color: var(--ink); font-weight: 700; }
 .coi-callout a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+.legacy-callout {
+  margin: 0 0 22px;
+  padding: 12px 15px;
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--muted);
+  border-radius: 2px;
+  background: var(--surface);
+  font: 400 14px/1.6 var(--font-body);
+  color: var(--muted);
+}
+.legacy-callout strong { color: var(--ink); font-weight: 700; }
+
+/* P5: Evidence Summary Cards & Verification Links on /about/ */
+.evidence-section { margin: 28px 0 6px; }
+.evidence-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+@media (max-width: 760px) {
+  .evidence-grid { grid-template-columns: 1fr; }
+}
+.evidence-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 16px;
+  border: 1px solid var(--rule);
+  border-top: 2px solid var(--rule-strong);
+  border-radius: 2px;
+  background: var(--surface);
+}
+.evidence-eyebrow {
+  font: 600 11.5px/1.25 var(--font-mono);
+  color: var(--muted);
+  letter-spacing: 0.04em;
+  margin-bottom: 6px;
+}
+.prose h3.evidence-title {
+  font: 700 16px/1.4 var(--font-head);
+  color: var(--ink);
+  margin: 0 0 8px;
+}
+.prose p.evidence-body {
+  font: 400 14px/1.62 var(--font-body);
+  color: var(--ink-body);
+  margin: 0 0 14px;
+}
+.evidence-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.prose a.evidence-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 5px 10px;
+  border: 1px solid var(--rule-strong);
+  border-radius: 2px;
+  background: var(--bg);
+  color: var(--ink);
+  font: 600 12px/1.2 var(--font-mono);
+  text-decoration: none;
+}
+.prose a.evidence-link:hover {
+  background: var(--ink);
+  color: var(--bg);
+  text-decoration: none;
+}
+.evidence-cell { white-space: nowrap; }
+.prose a.evidence-table-link {
+  font: 600 12px/1.3 var(--font-mono);
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
 
 .next-steps-section {
   margin-top: 38px;

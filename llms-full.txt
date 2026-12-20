@@ -2833,7 +2833,7 @@ TAGS: 토큰화, RWA, 토큰증권, STO, IOSCO, 토큰화주식, 예금토큰, �
 
 ================================================================================
 TITLE: 디지털자산 기본법 핵심 정리, 거래소 지분 제한보다 무서운 5가지 조문
-PILLAR: 스테이블코인 및 기관 화폐 (03 / CBDC)
+PILLAR: 토큰증권 및 디지털자산 법제 (04 / STO)
 DATE: 2026-11-29
 CANONICAL_URL: https://snowd-zk.github.io/zksnowd-research/posts/digital-asset-basic-act-briefing/
 CITATION: zkSnowD. (2026-11-29). 디지털자산 기본법 핵심 정리, 거래소 지분 제한보다 무서운 5가지 조문. zkSnowD Research. https://snowd-zk.github.io/zksnowd-research/posts/digital-asset-basic-act-briefing/

@@ -33,6 +33,12 @@
 - 다자간연산 및 임계서명 지갑 보안 (Multi-Party Computation · MPC)
 - 영지식증명 및 하드웨어 신뢰실행환경 (ZKP & Confidential Computing · TEE)
 
+## Evidence Summary (판단 · 설계 · 증명)
+
+- [01 · 판단] 1차 원문 대조와 한계 분리 — 규제기관·표준화기구·학술 1차 원문(22편)을 기준일과 함께 대조하고, 원문에 적힌 사실과 개인 해석·미공개 한계를 분리해 기록합니다. ([정본 아카이브 →](https://snowd-zk.github.io/zksnowd-research/posts/) | [티스토리 심층본 ↗](https://zksnowd.tistory.com/))
+- [02 · 설계] 암호·금융보안 R&D 기획 및 개념 구조화 — 영지식증명(ZKP), 양자내성암호(PQC), 다자간연산(MPC)·신뢰실행환경(TEE) 국가 R&D 및 표준화 과제를 총괄·기획하고, 핵심 암호 개념을 9개 3D 전시 부스로 구조화했습니다. ([R&D 수행 이력 ↓](https://snowd-zk.github.io/zksnowd-research/about/#selected-projects) | [크립토피디아 전시 ↗](https://snowd-zk.github.io/zksnowd-research/cryptopedia/))
+- [03 · 증명] 공공 표창 및 공개 채널 교차 검증 — 2026년 한국인터넷진흥원(KISA) 표창 및 한양대학교 경제금융대학 박사과정 수료 이력을 보유하며, 모든 글의 서지 인용과 오류 정정 내역을 공개 채널에서 검증받습니다. ([자격·표창 내역 ↓](https://snowd-zk.github.io/zksnowd-research/about/#credentials) | [LinkedIn 프로필 ↗](https://www.linkedin.com/in/zksnowd/))
+
 ## Credentials & Recognition
 
 - [2026] 2026년 한국인터넷진흥원(KISA) 표창 — 블록체인 기술 및 산업 발전 기여 공로
@@ -73,12 +79,12 @@
 ## 03 / CBDC — 스테이블코인 및 기관 화폐
 
 - [이더리움 위 도매용 CBDC, 스위스중앙은행이 경고한 뱅크런과 비상 탈출구](https://snowd-zk.github.io/zksnowd-research/posts/snb-public-blockchain-wcbdc/) (2026-12-02) — 중앙은행이 이더리움 같은 퍼블릭 블록체인에 직접 돈을 발행하면 어떤 일이 벌어질까요? 스위스중앙은행(SNB)과 SIX, Taurus, Category Labs 전문가들이 쓴 54쪽 보고서를 끝까지 읽어 보니, 정작 중앙은행이 가장 두려워한 벽은 속도가 아니라 투명성과 탈출...
-- [디지털자산 기본법 핵심 정리, 거래소 지분 제한보다 무서운 5가지 조문](https://snowd-zk.github.io/zksnowd-research/posts/digital-asset-basic-act-briefing/) (2026-11-29) — 요즘 코인 뉴스를 보면 온통 '거래소 대주주 지분 20% 제한' 이야기뿐입니다. 그런데 업계 전문 변호사의 발표를 끝까지 들어 보니, 정작 회사를 멈출 수 있는 조문은 따로 있었습니다. 뉴스 헤드라인에 가려진 진짜 중요한 5가지 조문 만 어려운 법 용어 다 빼고 3분 만에...
 
 ## 04 / STO — 토큰증권 및 디지털자산 법제
 
 - [토큰증권 거래소까지 열렸는데 유럽 14개국 중 7곳만 소유권을 인정합니다](https://snowd-zk.github.io/zksnowd-research/posts/bocconi-tokenised-securities-law/) (2026-12-02) — 유럽연합(EU)은 블록체인 기반 토큰증권 거래소까지 법으로 열어 두었지만, 정작 유럽 14개국 중 절반만 그 토큰의 법적 소유권을 인정합니다. 보코니 대학교 필리포 안눈치아타 교수의 38쪽 비교법 논문을 읽어 보니, 정작 시장을 가로막는 진짜 벽은 기술이 아니라 나라마다 ...
 - [디지털자산법안 전문 분석: 업종 인가·스테이블코인·ICO·무과실책임 핵심 정리](https://snowd-zk.github.io/zksnowd-research/posts/kpmg-digital-asset-act/) (2026-11-29) — 금융위원회가 발표한 디지털자산법 제정안의 업종 세분화, 원화 스테이블코인, ICO 허용, 거래소 소유 제한, 무과실 손해배상 등 핵심 내용을 조문 단위로 분석한다.
+- [디지털자산 기본법 핵심 정리, 거래소 지분 제한보다 무서운 5가지 조문](https://snowd-zk.github.io/zksnowd-research/posts/digital-asset-basic-act-briefing/) (2026-11-29) — 요즘 코인 뉴스를 보면 온통 '거래소 대주주 지분 20% 제한' 이야기뿐입니다. 그런데 업계 전문 변호사의 발표를 끝까지 들어 보니, 정작 회사를 멈출 수 있는 조문은 따로 있었습니다. 뉴스 헤드라인에 가려진 진짜 중요한 5가지 조문 만 어려운 법 용어 다 빼고 3분 만에...
 
 ## 05 / RWA — 실물연계자산 및 기관 온체인 금융
 

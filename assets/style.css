@@ -715,3 +715,13 @@ main.workspace { padding: 44px 0 96px; min-width: 0; }
 .search-item-title { font: 500 15px/1.4 var(--font-head); margin: 3px 0; }
 .search-item-desc { font-size: 13px; color: var(--muted); }
 .search-empty { padding: 28px; text-align: center; color: var(--muted); font: 13px var(--font-mono); }
+
+/* Mobile table fix (2026-12-22): keep columns readable, scroll horizontally
+   instead of crushing cells to one character per line. */
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.prose table { min-width: 640px; }
+.prose th, .prose td { overflow-wrap: normal; word-break: keep-all; }
+@media (max-width: 680px) {
+  .prose table { font-size: 13.5px; }
+  .prose th, .prose td { padding: 8px; }
+}

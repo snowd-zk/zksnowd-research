@@ -151,77 +151,39 @@ main.workspace { padding: 44px 0 96px; min-width: 0; }
   main.workspace { order: 1; padding: 16px 0 48px; }
 }
 
-/* P2: Homepage Identity Block */
+/* Compact Homepage Header Block */
 .identity-block {
-  padding-bottom: 24px;
-  margin-bottom: 34px;
+  padding-bottom: 16px;
+  margin-bottom: 26px;
   border-bottom: 1.5px solid var(--rule-strong);
 }
 .identity-name {
-  font: 700 32px/1.15 var(--font-head);
+  font: 700 26px/1.2 var(--font-head);
   color: var(--ink);
-  margin: 0 0 6px;
+  margin: 0 0 4px;
   letter-spacing: -0.025em;
 }
 .identity-role {
-  font: 500 16px/1.6 var(--font-body);
+  font: 500 13.5px/1.45 var(--font-mono);
   color: var(--muted);
-  margin: 0 0 14px;
+  margin: 0;
 }
 .identity-affil {
-  font: 400 16px/1.6 var(--font-body);
+  font: 400 14px/1.55 var(--font-body);
   color: var(--muted);
-  margin: -8px 0 14px;
+  margin: 4px 0 0;
 }
-.identity-thesis {
-  font: 700 18px/1.62 var(--font-body);
-  color: var(--ink);
-  margin: 0 0 6px;
-}
-.identity-thesis-en {
-  font: 400 16px/1.6 var(--font-body);
+.identity-tagline {
+  font: 400 14px/1.55 var(--font-body);
   color: var(--muted);
-  margin: 0 0 14px;
+  margin: 6px 0 0;
 }
-.identity-desc {
-  font: 400 16px/1.65 var(--font-body);
-  color: var(--ink-body);
-  max-width: 720px;
-}
-.identity-desc p { margin: 0 0 6px; }
-.identity-desc p:last-child { margin-bottom: 0; }
-.identity-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 18px;
-}
-.identity-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 44px;
-  padding: 10px 18px;
-  border: 1.5px solid var(--rule-strong);
-  border-radius: 2px;
-  font: 700 14.5px/1.2 var(--font-head);
-  color: var(--ink);
-  background: var(--bg);
-  text-decoration: none;
-}
-.identity-btn:hover { background: var(--hover); text-decoration: none; }
-.identity-btn-primary { background: var(--ink); color: var(--bg); }
-.identity-btn-primary:hover { background: var(--bg); color: var(--ink); }
 @media (max-width: 600px) {
-  .identity-block { padding-bottom: 16px; margin-bottom: 24px; }
-  .identity-name { font-size: 26px; margin-bottom: 4px; }
-  .identity-role { font-size: 16px; line-height: 1.6; margin-bottom: 8px; }
-  .identity-thesis { font-size: 16px; line-height: 1.6; margin-bottom: 4px; }
-  .identity-thesis-en { font-size: 16px; line-height: 1.6; margin-bottom: 8px; }
-  .identity-desc { font-size: 16px; line-height: 1.6; }
-  .identity-desc p { margin-bottom: 4px; }
-  .identity-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
-  .identity-btn { width: 100%; padding: 8px 8px; font-size: 14px; white-space: nowrap; }
+  .identity-block { padding-bottom: 12px; margin-bottom: 16px; }
+  .identity-name { font-size: 22px; margin-bottom: 3px; }
+  .identity-role { font-size: 12px; line-height: 1.42; }
+  .identity-affil { font-size: 13px; line-height: 1.45; margin-top: 3px; }
+  .identity-tagline { font-size: 13px; line-height: 1.5; margin-top: 5px; }
 }
 
 /* Shared Section Headers */
@@ -317,25 +279,25 @@ main.workspace { padding: 44px 0 96px; min-width: 0; }
   color: var(--ink);
 }
 .aux-exhibit-card {
-  margin-top: 14px;
-  padding: 12px 16px;
+  margin-top: 12px;
+  padding: 11px 14px;
   border: 1px solid var(--rule);
   border-radius: 2px;
   background: var(--surface);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
 }
 .aux-exhibit-copy { min-width: 0; }
 .aux-exhibit-title {
   display: block;
-  font: 700 15px/1.4 var(--font-head);
+  font: 700 14px/1.35 var(--font-head);
   color: var(--ink);
   margin-bottom: 2px;
 }
 .aux-exhibit-desc {
-  font: 400 14.5px/1.6 var(--font-body);
+  font: 400 13.5px/1.55 var(--font-body);
   color: var(--muted);
   margin: 0;
 }
@@ -344,11 +306,11 @@ main.workspace { padding: 44px 0 96px; min-width: 0; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 44px;
-  padding: 8px 14px;
+  min-height: 40px;
+  padding: 6px 12px;
   border: 1px solid var(--rule-strong);
   border-radius: 2px;
-  font: 600 13px/1.2 var(--font-mono);
+  font: 600 12.5px/1.2 var(--font-mono);
   color: var(--ink);
   background: var(--bg);
   white-space: nowrap;
@@ -358,23 +320,16 @@ main.workspace { padding: 44px 0 96px; min-width: 0; }
   .aux-exhibit-card { flex-direction: column; align-items: stretch; }
   .aux-exhibit-link { width: 100%; }
 }
-.start-footer-links {
-  margin-top: 14px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 4px 10px;
-  font: 600 15px/1.6 var(--font-body);
+@media (max-width: 600px) {
+  .sec-head { margin-bottom: 12px; }
+  .sec-heading { font-size: 19px; margin-bottom: 3px; }
+  .sec-sub { font-size: 14px; line-height: 1.5; }
+  .start-card { padding: 14px 15px; }
+  .start-card-title { font-size: 16px; margin-bottom: 8px; }
+  .start-card-desc { font-size: 14.5px; line-height: 1.55; margin-bottom: 12px; }
 }
-.start-footer-links a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: var(--ink);
-}
-.start-footer-links .sep { color: var(--faint); }
 
-/* P1: Boundaries & Contact Section */
+/* Bottom Intro, Boundaries & Contact Section */
 .boundaries-section {
   scroll-margin-top: 24px;
   margin-top: 56px;
@@ -383,6 +338,25 @@ main.workspace { padding: 44px 0 96px; min-width: 0; }
   font: 400 16px/1.65 var(--font-body);
   color: var(--ink-body);
 }
+.bottom-intro {
+  margin-bottom: 26px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--rule);
+}
+.bottom-thesis {
+  font: 700 16.5px/1.6 var(--font-body);
+  color: var(--ink);
+  margin: 8px 0 4px;
+}
+.bottom-thesis-en {
+  font: 400 14.5px/1.55 var(--font-body);
+  color: var(--muted);
+  margin: 0 0 12px;
+}
+.bottom-desc p { margin: 0 0 6px; max-width: 720px; }
+.bottom-desc p:last-child { margin-bottom: 0; }
+.bottom-about-link { margin: 12px 0 0; font: 600 14.5px/1.5 var(--font-body); }
+.bottom-about-link a { text-decoration: underline; text-underline-offset: 3px; }
 .contact-spec {
   border: 1px solid var(--rule);
   border-radius: 2px;

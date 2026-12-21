@@ -12,8 +12,8 @@
 ## Start Here — Featured Monographs (대표 글 3편)
 
 - [022 | PQC · 6분 · 시한 있음] [양자내성암호 아직 먼 일일까? 싱가포르 은행과 결제망은 2027년 6월이 첫 시한입니다](https://snowd-zk.github.io/zksnowd-research/posts/mas-quantum-safe-migration/) (기준일 2026-12-15) — 싱가포르 통화청(MAS)이 정한 2027년 6월 시한이 은행과 결제망에 무엇을 요구하는지, 원문 문장과 제 해석을 나눠 정리했습니다.
-- [021 | ZKP · 6분] [영지식증명 은행 결제에서 150억 수신처는 숨기고 보낸 은행만 공개하는 이유](https://snowd-zk.github.io/zksnowd-research/posts/banca-ditalia-zkp-interbank/) (기준일 2026-12-13) — 은행 간 결제에 영지식증명을 적용한 이탈리아 중앙은행 사례를 원문 기준으로 정리했습니다. 공개된 내용과 공개되지 않은 내용을 구분해 적었습니다.
-- [003 | RWA · 4분] [토큰화 주식 샀는데 주주가 아니라고? IOSCO가 밝힌 93.8%의 함정](https://snowd-zk.github.io/zksnowd-research/posts/iosco-tokenization-2026/) (기준일 2026-11-29) — IOSCO 최종 보고서(FR/06/26, 2026-11)의 93.8%가 토큰화 주식 시장(17억 달러) 내 주주권 없는 트래커 채무증권 비중임을 밝히고, 이 수치로 말할 수 있는 것과 말할 수 없는 것을 나눴습니다.
+- [021 | ZKP · 6분] [영지식증명 은행 결제에서 150억 수신처는 숨기고 보낸 은행만 공개하는 이유](https://snowd-zk.github.io/zksnowd-research/posts/banca-ditalia-zkp-interbank/) (기준일 2026-12-13) — 은행 간 결제에 영지식증명을 적용한 이탈리아 중앙은행 사례를 원문 기준으로 정리했습니다.
+- [003 | RWA · 4분] [토큰화 주식 샀는데 주주가 아니라고? IOSCO가 밝힌 93.8%의 함정](https://snowd-zk.github.io/zksnowd-research/posts/iosco-tokenization-2026/) (기준일 2026-11-29) — IOSCO 보고서의 93.8%가 무엇에 대한 비율인지부터 밝히고, 말할 수 있는 것과 없는 것을 나눴습니다.
 - [EX | 3D 전시] [크립토피디아 암호 도감 — 개념부터 보기](https://snowd-zk.github.io/zksnowd-research/cryptopedia/) — 카이사르 암호부터 AES·공개키·해시·양자 위협·양자내성암호(PQC)까지 9개 3D 전시 부스 실습
 
 ## Scope, Contact & Independent Research Notice (경계·접점)

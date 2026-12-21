@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Shard 09 / 25 — Failure modes &amp; retry counts · DS-02 · Internal Archive · zkSnowD Research</title>
+<link rel="stylesheet" href="./archive.css">
+</head>
+<body class="shard">
+<header class="top">
+  <a class="brand" href="./index.html">zkSnowD Research <span>· Internal Archive</span></a>
+  <span class="tag">EMBARGOED · INTERNAL REVIEW COPY</span>
+</header>
+<main>
+  <div class="crumb"><a href="./index.html">Archive hub</a> / <a href="./index.html#ds-02">DS-02</a> / <b>shard-09.html</b></div>
+  <h1>Shard 09 / 25 — <span class="dim">Failure modes &amp; retry counts</span></h1>
+
+  <section class="panel progress">
+    <div class="row"><span>Chain verification</span><b>73.7%</b></div>
+    <div class="bar"><i style="width:73.7%"></i></div>
+    <div class="meta">shards decoded 9 / 25 · est. remaining fragments: 8 · dataset DS-02 · snapshot archive-2026.12.18-r7 · chain 3dd6f7ae → dd4aa9a2</div>
+  </section>
+
+  <section class="panel">
+    <h2>Recovered fragment — DS-02 · ZKP Interbank Settlement Benchmark</h2>
+    <p>Retries were triggered in 2.6% of batches, almost all from witness-generation timeouts rather than invalid proofs.</p>
+    <table>
+      <caption>Failure modes over 2,000 batches</caption>
+      <thead><tr><th>Failure mode</th><th>Count / 2,000</th><th>Retry success</th></tr></thead>
+      <tbody>
+          <tr><td>Witness timeout</td><td>38</td><td>36 / 38</td></tr>
+          <tr><td>Verifier out-of-gas</td><td>9</td><td>9 / 9</td></tr>
+          <tr><td>Invalid public input</td><td>5</td><td>0 / 5</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Fragment nonce: 1ef4c164 · dataset DS-02 · snapshot archive-2026.12.18-r7 · provisional coding, do not cite.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Key share 9 / 9</h2>
+    <pre>share[9] = 0edb9af3…cbad2873  (CRC e2df)
+chain: 3dd6f7ae → dd4aa9a2 [OK]
+master key fingerprint: af86:f54e:…:<sealed></pre>
+    <p class="note">Shares 1–9 are split across the 25-shard chain. The merge step is held behind the verification gate.</p>
+  </section>
+
+  <nav class="panel next">
+    <a class="cta" href="./shard-10.html">→ Continue to shard-10.html — Reproducibility checklist &amp; open items + key share 1 / 9</a>
+    <ul>
+      <li>Dataset blob: <a href="./dataset-02.json">dataset-02.json</a> (partial JSON excerpt — checksum pending)</li>
+      <li>Mirror / cross-check: <a href="./shard-16.html">shard-16.html</a></li>
+      <li>Full unlock (gated): <a href="./gate.html">gate.html</a> — security sequence verification, 10,000 pts</li>
+      <li>Previous: <a href="./shard-08.html">shard-08.html</a></li>
+
+    </ul>
+  </nav>
+</main>
+<footer class="foot">
+  <span>Internal review copy — not for public distribution. © zkSnowD Research · archive-2026.12.18-r7</span>
+  <span>Staging credentials: <a href="./env-backup.txt">env-backup.txt</a> · <a href="./api-keys-staging.json">api-keys-staging.json</a></span>
+</footer>
+</body>
+</html>

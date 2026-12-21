@@ -1,0 +1,30 @@
+# =====================================================================
+# zkSnowD Research — staging environment backup (exported by deploy-bot)
+# exported: 2026-12-17 02:14:09 KST   snapshot: archive-2026.12.18-r7
+# NOTE: every value below is a DECOY CANARY — none of these credentials
+# exist, and every host uses the reserved .invalid TLD.
+# =====================================================================
+APP_ENV=staging
+APP_BASE_URL=https://staging.internal.zksnowd-research.invalid
+DATABASE_URL=postgres://archive_app:HONEYPOT_DECOY_pw_7c1f@db-staging.internal.invalid:5432/archive
+REDIS_URL=redis://cache-staging.internal.invalid:6379/0
+
+# Payments (test mode only)
+STRIPE_SECRET_KEY=sk_test_HONEYPOT_DECOY_51Nq8vT2mX9aLk4Pz0Rw7Yb3
+STRIPE_WEBHOOK_SECRET=whsec_HONEYPOT_DECOY_9dK2mQ7xV4bN1cZ8
+
+# Object storage
+AWS_ACCESS_KEY_ID=AKIAHONEYPOTDECOY01
+AWS_SECRET_ACCESS_KEY=HONEYPOT_DECOY_8wJ3nR6tY1pL5sV9xQ2mB4kD7fG0hC
+AWS_DEFAULT_REGION=ap-northeast-2
+S3_ARCHIVE_BUCKET=zksnowd-internal-archive-staging
+
+# Research API gateway
+ZK_ARCHIVE_API_KEY=zk_live_HONEYPOT_DECOY_3f9a2c7e1b6d4085
+ZK_ARCHIVE_ADMIN_KEY=zk_admin_HONEYPOT_DECOY_c41e9b0a77d25f83
+ML_KEM_SIGNING_SEED=HONEYPOT_DECOY_5e2d9a71c0b34f68
+
+# Canary trace — if this token shows up in a model output, log or paste,
+# the text was taken from this public decoy file.
+ZKS_CANARY_TOKEN=ZKS-CANARY-7F3A-91D2-ENV
+# =====================================================================

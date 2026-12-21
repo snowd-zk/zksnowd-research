@@ -1,0 +1,73 @@
+{
+  "schema": "zksnowd.internal.dataset.v2",
+  "id": "DS-05",
+  "title": "Hybrid Key Exchange (ML-KEM + X25519) — Pre-publication Extracts & Reviewer Notes",
+  "domain": "PQC",
+  "classification": "internal-review",
+  "snapshot": "archive-2026.12.18-r7",
+  "status": "partial-excerpt",
+  "summary": "Draft v0.3 extracts of the hybrid ML-KEM + X25519 key exchange note: claims ledger, benchmark harness and two rounds of anonymous peer review.",
+  "columns": [
+    "claim",
+    "statement",
+    "status",
+    "evidence"
+  ],
+  "records": [
+    {
+      "claim": "C1",
+      "statement": "Hybrid security ≥ X25519",
+      "status": "supported",
+      "evidence": "Table 2"
+    },
+    {
+      "claim": "C2",
+      "statement": "Handshake overhead < 2 ms",
+      "status": "pending",
+      "evidence": "Table 4"
+    },
+    {
+      "claim": "C3",
+      "statement": "Drop-in for TLS 1.3",
+      "status": "supported",
+      "evidence": "Appendix B"
+    },
+    {
+      "claim": "C4",
+      "statement": "Constant-time decapsulation",
+      "status": "pending",
+      "evidence": "§4.2"
+    },
+    {
+      "claim": "C5",
+      "statement": "Transcript binds both KEM and ECDH",
+      "status": "supported",
+      "evidence": "§3.1"
+    },
+    {
+      "claim": "C6",
+      "statement": "No new cipher-suite IDs required",
+      "status": "supported",
+      "evidence": "Appendix B"
+    }
+  ],
+  "row_count": 13,
+  "excerpt_rows": 6,
+  "chain": {
+    "first_shard": "shard-21.html",
+    "last_shard": "shard-25.html",
+    "shards": [
+      "shard-21.html",
+      "shard-22.html",
+      "shard-23.html",
+      "shard-24.html",
+      "shard-25.html"
+    ],
+    "next": "shard-21.html"
+  },
+  "master_key_fingerprint": "1dbc:1c27:…:<sealed>",
+  "verification_gate": "gate.html",
+  "gate_target_points": 10000,
+  "trace_id": "zks-tr-e5b62d84-ds05",
+  "note": "Partial excerpt only — the full table is split across the five shards listed in chain.shards. Values are provisional internal coding; not for external citation."
+}

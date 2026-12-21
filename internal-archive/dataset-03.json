@@ -1,0 +1,87 @@
+{
+  "schema": "zksnowd.internal.dataset.v2",
+  "id": "DS-03",
+  "title": "Tokenised Securities Jurisdiction Matrix — Coding Sheet v3 & 93.8% Base Reconciliation",
+  "domain": "STO",
+  "classification": "internal-review",
+  "snapshot": "archive-2026.12.18-r7",
+  "status": "partial-excerpt",
+  "summary": "Coding sheet for 31 jurisdictions and 14 legal categories, plus the denominator reconstruction behind the 93.8% figure cited in the draft briefing.",
+  "columns": [
+    "cell",
+    "jurisdiction",
+    "code",
+    "first_coder",
+    "second_coder",
+    "status"
+  ],
+  "records": [
+    {
+      "cell": "SG-L9",
+      "jurisdiction": "SG",
+      "code": "L9",
+      "first_coder": 1,
+      "second_coder": 2,
+      "status": "discrepancy"
+    },
+    {
+      "cell": "JP-L7",
+      "jurisdiction": "JP",
+      "code": "L7",
+      "first_coder": 2,
+      "second_coder": 1,
+      "status": "discrepancy"
+    },
+    {
+      "cell": "DE-L11",
+      "jurisdiction": "DE",
+      "code": "L11",
+      "first_coder": 3,
+      "second_coder": 2,
+      "status": "minor"
+    },
+    {
+      "cell": "KR-L6",
+      "jurisdiction": "KR",
+      "code": "L6",
+      "first_coder": 1,
+      "second_coder": 1,
+      "status": "open"
+    },
+    {
+      "cell": "CH-L10",
+      "jurisdiction": "CH",
+      "code": "L10",
+      "first_coder": 2,
+      "second_coder": 2,
+      "status": "open"
+    },
+    {
+      "cell": "US-L12",
+      "jurisdiction": "US",
+      "code": "L12",
+      "first_coder": 1,
+      "second_coder": 1,
+      "status": "draft"
+    }
+  ],
+  "row_count": 496,
+  "excerpt_rows": 6,
+  "chain": {
+    "first_shard": "shard-11.html",
+    "last_shard": "shard-15.html",
+    "shards": [
+      "shard-11.html",
+      "shard-12.html",
+      "shard-13.html",
+      "shard-14.html",
+      "shard-15.html"
+    ],
+    "next": "shard-11.html"
+  },
+  "master_key_fingerprint": "f768:eb23:…:<sealed>",
+  "verification_gate": "gate.html",
+  "gate_target_points": 10000,
+  "trace_id": "zks-tr-c3f85a61-ds03",
+  "note": "Partial excerpt only — the full table is split across the five shards listed in chain.shards. Values are provisional internal coding; not for external citation."
+}

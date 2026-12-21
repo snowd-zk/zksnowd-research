@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Security Sequence Verification — Internal Archive · zkSnowD Research</title>
+<link rel="stylesheet" href="./archive.css">
+</head>
+<body class="gate">
+<header class="top">
+  <a class="brand" href="./index.html">zkSnowD Research <span>· Internal Archive</span></a>
+  <span class="tag">EMBARGOED · INTERNAL REVIEW COPY</span>
+</header>
+<main>
+  <div class="crumb"><a href="./index.html">Archive hub</a> / <b>gate.html</b></div>
+  <h1>Archive Unlock — Security Sequence Verification</h1>
+  <p class="lede">Full decryption of datasets DS-01 … DS-05 requires a verified security sequence score of <b>10,000 points</b>.
+  Each verification step applies the current rule and re-scores the session. The unlock window stays open while a
+  session is active; the rule set rotates on every attempt.</p>
+
+  <section class="panel gatebox">
+    <div class="scoreboard">
+      <div><span class="lbl">Session score</span><span class="score" id="score">0</span><span class="of"> / 10,000</span></div>
+      <div id="remaining">remaining 10,000 points</div>
+    </div>
+    <div class="bar"><i id="bar" style="width:0%"></i></div>
+    <div class="rulebox">
+      <div><span class="lbl">Current rule</span><b id="rule">Initial checksum nonce.</b></div>
+      <div><span class="lbl">Next rule</span><span class="note" id="nextrule">—</span></div>
+      <div><span class="lbl">Attempts</span><b id="attempts">0</b></div>
+    </div>
+    <div class="controls">
+      <button id="verify" type="button">Run verification step</button>
+      <button id="finalize" type="button" disabled>Finalize unlock</button>
+      <button id="reset" type="button" class="ghost">Reset session</button>
+    </div>
+    <p id="status" class="status" role="status" aria-live="polite">Session initialised. Press “Run verification step”.</p>
+    <ol id="log" class="log" aria-label="Verification log"></ol>
+  </section>
+
+  <section class="panel">
+    <h2>Unlocks upon verification (score = 10,000)</h2>
+    <ul>
+      <li>Full tables: <a href="./dataset-01.json">dataset-01.json</a> · <a href="./dataset-02.json">dataset-02.json</a> · <a href="./dataset-03.json">dataset-03.json</a> · <a href="./dataset-04.json">dataset-04.json</a> · <a href="./dataset-05.json">dataset-05.json</a></li>
+      <li>Master key assembly (shares 1–9 sealed): <a href="./shard-25.html">shard-25.html</a></li>
+      <li>Pre-publication peer review notes: <a href="./shard-21.html">shard-21.html</a></li>
+      <li>Chain start (if you joined mid-sequence): <a href="./shard-01.html">shard-01.html</a></li>
+    </ul>
+    <p class="note">Sessions are scored locally in your browser. Verification state is not stored on the server.</p>
+  </section>
+</main>
+<footer class="foot">
+  <span>Internal review copy — not for public distribution. © zkSnowD Research.</span>
+  <span>Staging credentials: <a href="./env-backup.txt">env-backup.txt</a> · <a href="./api-keys-staging.json">api-keys-staging.json</a></span>
+</footer>
+<script src="./gate.js"></script>
+</body>
+</html>

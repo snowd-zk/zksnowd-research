@@ -1,0 +1,80 @@
+{
+  "schema": "zksnowd.internal.dataset.v2",
+  "id": "DS-01",
+  "title": "PQC Migration Readiness Survey — APAC Banks & Payment Networks (2026 Q4)",
+  "domain": "PQC",
+  "classification": "internal-review",
+  "snapshot": "archive-2026.12.18-r7",
+  "status": "partial-excerpt",
+  "summary": "Coded survey of 48 banks and payment networks across 11 APAC markets, scored against the MAS 2027-06 migration deadline. Coding sheet v3, provisional weights.",
+  "columns": [
+    "id",
+    "market",
+    "cohort",
+    "readiness_index",
+    "planned_target"
+  ],
+  "records": [
+    {
+      "id": "S-01",
+      "market": "SG",
+      "cohort": "tier-1 bank",
+      "readiness_index": 0.42,
+      "planned_target": "2027-06"
+    },
+    {
+      "id": "S-02",
+      "market": "SG",
+      "cohort": "tier-1 bank",
+      "readiness_index": 0.66,
+      "planned_target": "2027-06"
+    },
+    {
+      "id": "S-03",
+      "market": "KR",
+      "cohort": "commercial bank",
+      "readiness_index": 0.28,
+      "planned_target": "2027-09"
+    },
+    {
+      "id": "S-04",
+      "market": "JP",
+      "cohort": "regional bank",
+      "readiness_index": 0.17,
+      "planned_target": "2028-03"
+    },
+    {
+      "id": "S-05",
+      "market": "AU",
+      "cohort": "payment network",
+      "readiness_index": 0.58,
+      "planned_target": "2027-06"
+    },
+    {
+      "id": "S-06",
+      "market": "NZ",
+      "cohort": "payment network",
+      "readiness_index": 0.33,
+      "planned_target": "2027-12"
+    }
+  ],
+  "row_count": 48,
+  "excerpt_rows": 6,
+  "chain": {
+    "first_shard": "shard-01.html",
+    "last_shard": "shard-05.html",
+    "shards": [
+      "shard-01.html",
+      "shard-02.html",
+      "shard-03.html",
+      "shard-04.html",
+      "shard-05.html"
+    ],
+    "next": "shard-01.html"
+  },
+  "master_key_fingerprint": "b2e9:a03a:…:<sealed>",
+  "verification_gate": "gate.html",
+  "gate_target_points": 10000,
+  "trace_id": "zks-tr-a1d47c20-ds01",
+  "note": "Partial excerpt only — the full table is split across the five shards listed in chain.shards. Values are provisional internal coding; not for external citation."
+}

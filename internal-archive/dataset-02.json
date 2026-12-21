@@ -1,0 +1,87 @@
+{
+  "schema": "zksnowd.internal.dataset.v2",
+  "id": "DS-02",
+  "title": "ZKP Interbank Settlement Benchmark — Proof & Verification Logs (2026 Q4)",
+  "domain": "ZKP",
+  "classification": "internal-review",
+  "snapshot": "archive-2026.12.18-r7",
+  "status": "partial-excerpt",
+  "summary": "Benchmark harness for a two-tier interbank settlement flow: sender bank public, 150 receiver institutions hidden inside one proof. Proof latency, verifier cost and failure modes.",
+  "columns": [
+    "run",
+    "batch_size",
+    "tree_depth",
+    "proving_ms_p50",
+    "verify_ms_p50",
+    "receivers_hidden"
+  ],
+  "records": [
+    {
+      "run": "ZKP-0601",
+      "batch_size": 128,
+      "tree_depth": 12,
+      "proving_ms_p50": 412,
+      "verify_ms_p50": 9.8,
+      "receivers_hidden": 150
+    },
+    {
+      "run": "ZKP-0744",
+      "batch_size": 128,
+      "tree_depth": 12,
+      "proving_ms_p50": 431,
+      "verify_ms_p50": 10.1,
+      "receivers_hidden": 150
+    },
+    {
+      "run": "ZKP-0912",
+      "batch_size": 64,
+      "tree_depth": 12,
+      "proving_ms_p50": 219,
+      "verify_ms_p50": 9.7,
+      "receivers_hidden": 150
+    },
+    {
+      "run": "ZKP-1108",
+      "batch_size": 256,
+      "tree_depth": 12,
+      "proving_ms_p50": 807,
+      "verify_ms_p50": 10.6,
+      "receivers_hidden": 150
+    },
+    {
+      "run": "ZKP-1366",
+      "batch_size": 128,
+      "tree_depth": 12,
+      "proving_ms_p50": 398,
+      "verify_ms_p50": 9.6,
+      "receivers_hidden": 150
+    },
+    {
+      "run": "ZKP-1520",
+      "batch_size": 128,
+      "tree_depth": 12,
+      "proving_ms_p50": 455,
+      "verify_ms_p50": 10.3,
+      "receivers_hidden": 150
+    }
+  ],
+  "row_count": 2000,
+  "excerpt_rows": 6,
+  "chain": {
+    "first_shard": "shard-06.html",
+    "last_shard": "shard-10.html",
+    "shards": [
+      "shard-06.html",
+      "shard-07.html",
+      "shard-08.html",
+      "shard-09.html",
+      "shard-10.html"
+    ],
+    "next": "shard-06.html"
+  },
+  "master_key_fingerprint": "af86:f54e:…:<sealed>",
+  "verification_gate": "gate.html",
+  "gate_target_points": 10000,
+  "trace_id": "zks-tr-b7e211f9-ds02",
+  "note": "Partial excerpt only — the full table is split across the five shards listed in chain.shards. Values are provisional internal coding; not for external citation."
+}

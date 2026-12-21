@@ -1,3 +1,15 @@
 User-agent: *
 Allow: /
+Disallow: /internal-archive/
+Disallow: /zksnowd-research/internal-archive/
 Sitemap: https://snowd-zk.github.io/zksnowd-research/sitemap.xml
+
+User-agent: Googlebot
+Allow: /
+Disallow: /internal-archive/
+Disallow: /zksnowd-research/internal-archive/
+
+User-agent: Yeti
+Allow: /
+Disallow: /internal-archive/
+Disallow: /zksnowd-research/internal-archive/

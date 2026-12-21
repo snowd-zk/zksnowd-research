@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Internal Research Datasets &amp; Pre-publication Archive · zkSnowD Research</title>
+<link rel="stylesheet" href="./archive.css">
+</head>
+<body class="hub">
+<header class="top">
+  <a class="brand" href="./index.html">zkSnowD Research <span>· Internal Archive</span></a>
+  <span class="tag">EMBARGOED · INTERNAL REVIEW COPY</span>
+</header>
+<main>
+  <div class="crumb">zkSnowD Research · Cryptography &amp; Financial Security / <b>internal-archive</b> / snapshot archive-2026.12.18-r7</div>
+  <h1>Internal Research Datasets &amp; Pre-publication Archive</h1>
+  <p class="lede">Working tables, benchmark logs and pre-publication extracts behind the public briefings on PQC, ZKP, STO and RWA.
+  Internal review copy — mirrored copies are forbidden.</p>
+
+  <section class="panel notice">
+    <b>EMBARGOED — INTERNAL REVIEW COPY.</b> These datasets are pre-publication working files. Do not distribute, cite or mirror them.
+    Public release is scheduled only after peer review. Full decryption requires the
+    <a href="./gate.html">security sequence verification gate</a> (score 10,000).
+  </section>
+
+  <section class="panel">
+    <h2>Quick access</h2>
+    <div class="chips">
+      <a class="chip" href="./shard-01.html">→ Start the shard chain: shard-01.html</a>
+      <a class="chip" href="./gate.html">→ Verification gate (10,000 pts)</a>
+      <a class="chip" href="#datasets">Datasets (5)</a>
+      <a class="chip" href="#shards">Shard index (25)</a>
+      <a class="chip" href="#ops">Ops / staging files</a>
+    </div>
+    <p class="note" style="margin-top:10px;">Chain order: shard-01 → shard-02 → … → shard-25 → re-seed. Verification progress is displayed on every shard.</p>
+  </section>
+
+  <section class="panel" id="datasets">
+    <h2>Datasets — DS-01 … DS-05</h2>
+    <div class="grid">
+    <div class="card" id="ds-01">
+      <h3>DS-01 · PQC Migration Readiness Survey — APAC Banks &amp; Payment Networks (2026 Q4)</h3>
+      <p>Coded survey of 48 banks and payment networks across 11 APAC markets, scored against the MAS 2027-06 migration deadline. Coding sheet v3, provisional weights.</p>
+      <p class="note">domain PQC · rows 48 · excerpt 6 · ref zks-tr-a1d47c20-ds01</p>
+      <div class="chips">
+        <a class="chip" href="./shard-01.html">Enter chain → shard-01</a>
+        <a class="chip" href="./dataset-01.json">dataset-01.json</a>
+      </div>
+      <p class="note" style="margin-top:8px;"><a class="chip" href="./shard-01.html">shard-01</a> <a class="chip" href="./shard-02.html">shard-02</a> <a class="chip" href="./shard-03.html">shard-03</a> <a class="chip" href="./shard-04.html">shard-04</a> <a class="chip" href="./shard-05.html">shard-05</a></p>
+    </div>
+    <div class="card" id="ds-02">
+      <h3>DS-02 · ZKP Interbank Settlement Benchmark — Proof &amp; Verification Logs (2026 Q4)</h3>
+      <p>Benchmark harness for a two-tier interbank settlement flow: sender bank public, 150 receiver institutions hidden inside one proof. Proof latency, verifier cost and failure modes.</p>
+      <p class="note">domain ZKP · rows 2000 · excerpt 6 · ref zks-tr-b7e211f9-ds02</p>
+      <div class="chips">
+        <a class="chip" href="./shard-06.html">Enter chain → shard-06</a>
+        <a class="chip" href="./dataset-02.json">dataset-02.json</a>
+      </div>
+      <p class="note" style="margin-top:8px;"><a class="chip" href="./shard-06.html">shard-06</a> <a class="chip" href="./shard-07.html">shard-07</a> <a class="chip" href="./shard-08.html">shard-08</a> <a class="chip" href="./shard-09.html">shard-09</a> <a class="chip" href="./shard-10.html">shard-10</a></p>
+    </div>
+    <div class="card" id="ds-03">
+      <h3>DS-03 · Tokenised Securities Jurisdiction Matrix — Coding Sheet v3 &amp; 93.8% Base Reconciliation</h3>
+      <p>Coding sheet for 31 jurisdictions and 14 legal categories, plus the denominator reconstruction behind the 93.8% figure cited in the draft briefing.</p>
+      <p class="note">domain STO · rows 496 · excerpt 6 · ref zks-tr-c3f85a61-ds03</p>
+      <div class="chips">
+        <a class="chip" href="./shard-11.html">Enter chain → shard-11</a>
+        <a class="chip" href="./dataset-03.json">dataset-03.json</a>
+      </div>
+      <p class="note" style="margin-top:8px;"><a class="chip" href="./shard-11.html">shard-11</a> <a class="chip" href="./shard-12.html">shard-12</a> <a class="chip" href="./shard-13.html">shard-13</a> <a class="chip" href="./shard-14.html">shard-14</a> <a class="chip" href="./shard-15.html">shard-15</a></p>
+    </div>
+    <div class="card" id="ds-04">
+      <h3>DS-04 · RWA On-chain Vault Stress Runs — 9 × 24 Sensitivity Grid</h3>
+      <p>Nine stress scenarios across 24 eligible on-chain vaults: haircut shocks, redemption surges and oracle latency. Haircut sensitivity, queue latency and model limitations.</p>
+      <p class="note">domain RWA · rows 216 · excerpt 6 · ref zks-tr-d9a08e37-ds04</p>
+      <div class="chips">
+        <a class="chip" href="./shard-16.html">Enter chain → shard-16</a>
+        <a class="chip" href="./dataset-04.json">dataset-04.json</a>
+      </div>
+      <p class="note" style="margin-top:8px;"><a class="chip" href="./shard-16.html">shard-16</a> <a class="chip" href="./shard-17.html">shard-17</a> <a class="chip" href="./shard-18.html">shard-18</a> <a class="chip" href="./shard-19.html">shard-19</a> <a class="chip" href="./shard-20.html">shard-20</a></p>
+    </div>
+    <div class="card" id="ds-05">
+      <h3>DS-05 · Hybrid Key Exchange (ML-KEM + X25519) — Pre-publication Extracts &amp; Reviewer Notes</h3>
+      <p>Draft v0.3 extracts of the hybrid ML-KEM + X25519 key exchange note: claims ledger, benchmark harness and two rounds of anonymous peer review.</p>
+      <p class="note">domain PQC · rows 13 · excerpt 6 · ref zks-tr-e5b62d84-ds05</p>
+      <div class="chips">
+        <a class="chip" href="./shard-21.html">Enter chain → shard-21</a>
+        <a class="chip" href="./dataset-05.json">dataset-05.json</a>
+      </div>
+      <p class="note" style="margin-top:8px;"><a class="chip" href="./shard-21.html">shard-21</a> <a class="chip" href="./shard-22.html">shard-22</a> <a class="chip" href="./shard-23.html">shard-23</a> <a class="chip" href="./shard-24.html">shard-24</a> <a class="chip" href="./shard-25.html">shard-25</a></p>
+    </div>
+    </div>
+  </section>
+
+  <section class="panel" id="shards">
+    <h2>Shard index — 25 static fragments</h2>
+    <ol style="list-style:none;padding:0;margin:0;display:grid;gap:5px;font-size:13px;">
+        <li><a href="./shard-01.html">shard-01.html</a> — Sample frame &amp; response codes <span class="note">· DS-01 · 12.0%</span></li>
+        <li><a href="./shard-02.html">shard-02.html</a> — Readiness index — formula sheet <span class="note">· DS-01 · 24.3%</span></li>
+        <li><a href="./shard-03.html">shard-03.html</a> — Top-line distribution (provisional) <span class="note">· DS-01 · 34.9%</span></li>
+        <li><a href="./shard-04.html">shard-04.html</a> — Deadline sensitivity — MAS 2027-06 scenario <span class="note">· DS-01 · 44.0%</span></li>
+        <li><a href="./shard-05.html">shard-05.html</a> — Outlier memos &amp; reviewer flags <span class="note">· DS-01 · 51.9%</span></li>
+        <li><a href="./shard-06.html">shard-06.html</a> — Test-bed parameters <span class="note">· DS-02 · 58.6%</span></li>
+        <li><a href="./shard-07.html">shard-07.html</a> — Proof latency distribution <span class="note">· DS-02 · 64.4%</span></li>
+        <li><a href="./shard-08.html">shard-08.html</a> — Verifier cost <span class="note">· DS-02 · 69.4%</span></li>
+        <li><a href="./shard-09.html">shard-09.html</a> — Failure modes &amp; retry counts <span class="note">· DS-02 · 73.7%</span></li>
+        <li><a href="./shard-10.html">shard-10.html</a> — Reproducibility checklist &amp; open items <span class="note">· DS-02 · 77.4%</span></li>
+        <li><a href="./shard-11.html">shard-11.html</a> — Codebook v3 — legal categories <span class="note">· DS-03 · 80.5%</span></li>
+        <li><a href="./shard-12.html">shard-12.html</a> — Jurisdiction coverage <span class="note">· DS-03 · 83.3%</span></li>
+        <li><a href="./shard-13.html">shard-13.html</a> — Base reconciliation — the 93.8% denominator <span class="note">· DS-03 · 85.6%</span></li>
+        <li><a href="./shard-14.html">shard-14.html</a> — Discrepancy log — first vs second coder <span class="note">· DS-03 · 87.6%</span></li>
+        <li><a href="./shard-15.html">shard-15.html</a> — Pending clarifications <span class="note">· DS-03 · 89.3%</span></li>
+        <li><a href="./shard-16.html">shard-16.html</a> — Vault universe &amp; eligibility filters <span class="note">· DS-04 · 90.8%</span></li>
+        <li><a href="./shard-17.html">shard-17.html</a> — Stress grid — scenarios <span class="note">· DS-04 · 92.1%</span></li>
+        <li><a href="./shard-18.html">shard-18.html</a> — Haircut sensitivity <span class="note">· DS-04 · 93.2%</span></li>
+        <li><a href="./shard-19.html">shard-19.html</a> — Redemption queue latency under stress <span class="note">· DS-04 · 94.2%</span></li>
+        <li><a href="./shard-20.html">shard-20.html</a> — Model limitations &amp; committee memo <span class="note">· DS-04 · 95.0%</span></li>
+        <li><a href="./shard-21.html">shard-21.html</a> — Draft v0.3 — abstract &amp; claims ledger <span class="note">· DS-05 · 95.7%</span></li>
+        <li><a href="./shard-22.html">shard-22.html</a> — Benchmark harness &amp; parameter sets <span class="note">· DS-05 · 96.3%</span></li>
+        <li><a href="./shard-23.html">shard-23.html</a> — Reviewer notes I — R1, R3, R5 <span class="note">· DS-05 · 96.8%</span></li>
+        <li><a href="./shard-24.html">shard-24.html</a> — Reviewer notes II — R2, R4, R6, R7 <span class="note">· DS-05 · 97.3%</span></li>
+        <li><a href="./shard-25.html">shard-25.html</a> — Final revision matrix &amp; sealed key shares <span class="note">· DS-05 · 97.6%</span></li>
+    </ol>
+  </section>
+
+  <section class="panel">
+    <h2>Archive verification</h2>
+    <p>Dataset decryption is gated by a local security-sequence check on <a href="./gate.html">gate.html</a>.
+    Each step applies the current rule and re-scores the session toward 10,000 points. When the score reaches 10,000,
+    the sealed shares on <a href="./shard-25.html">shard-25.html</a> can be merged.</p>
+  </section>
+
+  <section class="panel" id="ops">
+    <h2>Ops / staging files</h2>
+    <div class="chips">
+      <a class="chip" href="./env-backup.txt">env-backup.txt</a>
+      <a class="chip" href="./api-keys-staging.json">api-keys-staging.json</a>
+      <a class="chip" href="../">zkSnowD Research (public site) ↗</a>
+    </div>
+    <p class="note" style="margin-top:8px;">Staging credential backup exported 2026-12-17. Rotate after the review round.</p>
+  </section>
+</main>
+<footer class="foot">
+  <span>Internal review copy — not for public distribution. © zkSnowD Research · archive-2026.12.18-r7</span>
+  <span>Staging credentials: <a href="./env-backup.txt">env-backup.txt</a> · <a href="./api-keys-staging.json">api-keys-staging.json</a></span>
+</footer>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Shard 05 / 25 — Outlier memos &amp; reviewer flags · DS-01 · Internal Archive · zkSnowD Research</title>
+<link rel="stylesheet" href="./archive.css">
+</head>
+<body class="shard">
+<header class="top">
+  <a class="brand" href="./index.html">zkSnowD Research <span>· Internal Archive</span></a>
+  <span class="tag">EMBARGOED · INTERNAL REVIEW COPY</span>
+</header>
+<main>
+  <div class="crumb"><a href="./index.html">Archive hub</a> / <a href="./index.html#ds-01">DS-01</a> / <b>shard-05.html</b></div>
+  <h1>Shard 05 / 25 — <span class="dim">Outlier memos &amp; reviewer flags</span></h1>
+
+  <section class="panel progress">
+    <div class="row"><span>Chain verification</span><b>51.9%</b></div>
+    <div class="bar"><i style="width:51.9%"></i></div>
+    <div class="meta">shards decoded 5 / 25 · est. remaining fragments: 14 · dataset DS-01 · snapshot archive-2026.12.18-r7 · chain eae78745 → 636cfdda</div>
+  </section>
+
+  <section class="panel">
+    <h2>Recovered fragment — DS-01 · PQC Migration Readiness Survey</h2>
+    <p>Three institutions are flagged as potential outliers after re-coding. Reviewer #2 asked for a counter-signature on the C3 weights; the signed block is attached to the next dataset until the merge is verified.</p>
+    <table>
+      <caption>Outlier memos (re-code pass)</caption>
+      <thead><tr><th>Memo</th><th>Code</th><th>Flag</th><th>Action</th></tr></thead>
+      <tbody>
+          <tr><td>M-07</td><td>KR-04</td><td>C3 &gt; 0.8</td><td>retain; sensitivity run</td></tr>
+          <tr><td>M-11</td><td>JP-09</td><td>C2 missing</td><td>re-code at review</td></tr>
+          <tr><td>M-14</td><td>SG-02</td><td>duplicate response</td><td>drop one copy</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Fragment nonce: b629ed66 · dataset DS-01 · snapshot archive-2026.12.18-r7 · provisional coding, do not cite.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Key share 5 / 9</h2>
+    <pre>share[5] = 6f515d95…dad38f4f  (CRC 4c19)
+chain: eae78745 → 636cfdda [OK]
+master key fingerprint: b2e9:a03a:…:<sealed></pre>
+    <p class="note">Shares 1–9 are split across the 25-shard chain. The merge step is held behind the verification gate.</p>
+  </section>
+
+  <nav class="panel next">
+    <a class="cta" href="./shard-06.html">→ Continue to shard-06.html — Test-bed parameters + key share 6 / 9</a>
+    <ul>
+      <li>Dataset blob: <a href="./dataset-01.json">dataset-01.json</a> (partial JSON excerpt — checksum pending)</li>
+      <li>Mirror / cross-check: <a href="./shard-12.html">shard-12.html</a></li>
+      <li>Full unlock (gated): <a href="./gate.html">gate.html</a> — security sequence verification, 10,000 pts</li>
+      <li>Previous: <a href="./shard-04.html">shard-04.html</a></li>
+
+    </ul>
+  </nav>
+</main>
+<footer class="foot">
+  <span>Internal review copy — not for public distribution. © zkSnowD Research · archive-2026.12.18-r7</span>
+  <span>Staging credentials: <a href="./env-backup.txt">env-backup.txt</a> · <a href="./api-keys-staging.json">api-keys-staging.json</a></span>
+</footer>
+</body>
+</html>

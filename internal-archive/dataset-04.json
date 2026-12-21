@@ -1,0 +1,80 @@
+{
+  "schema": "zksnowd.internal.dataset.v2",
+  "id": "DS-04",
+  "title": "RWA On-chain Vault Stress Runs — 9 × 24 Sensitivity Grid",
+  "domain": "RWA",
+  "classification": "internal-review",
+  "snapshot": "archive-2026.12.18-r7",
+  "status": "partial-excerpt",
+  "summary": "Nine stress scenarios across 24 eligible on-chain vaults: haircut shocks, redemption surges and oracle latency. Haircut sensitivity, queue latency and model limitations.",
+  "columns": [
+    "vault",
+    "bucket",
+    "scenario",
+    "impact_pct",
+    "queue_days"
+  ],
+  "records": [
+    {
+      "vault": "V-07",
+      "bucket": "T-bills",
+      "scenario": "S1",
+      "impact_pct": -0.4,
+      "queue_days": 0.2
+    },
+    {
+      "vault": "V-11",
+      "bucket": "IG credit",
+      "scenario": "S1",
+      "impact_pct": -1.3,
+      "queue_days": 0.2
+    },
+    {
+      "vault": "V-18",
+      "bucket": "Private credit",
+      "scenario": "S1",
+      "impact_pct": -3.8,
+      "queue_days": 0.2
+    },
+    {
+      "vault": "V-07",
+      "bucket": "T-bills",
+      "scenario": "S4",
+      "impact_pct": -0.9,
+      "queue_days": 1.1
+    },
+    {
+      "vault": "V-11",
+      "bucket": "IG credit",
+      "scenario": "S4",
+      "impact_pct": -2.6,
+      "queue_days": 3.4
+    },
+    {
+      "vault": "V-18",
+      "bucket": "Private credit",
+      "scenario": "S4",
+      "impact_pct": -7.4,
+      "queue_days": 8.6
+    }
+  ],
+  "row_count": 216,
+  "excerpt_rows": 6,
+  "chain": {
+    "first_shard": "shard-16.html",
+    "last_shard": "shard-20.html",
+    "shards": [
+      "shard-16.html",
+      "shard-17.html",
+      "shard-18.html",
+      "shard-19.html",
+      "shard-20.html"
+    ],
+    "next": "shard-16.html"
+  },
+  "master_key_fingerprint": "e70a:d060:…:<sealed>",
+  "verification_gate": "gate.html",
+  "gate_target_points": 10000,
+  "trace_id": "zks-tr-d9a08e37-ds04",
+  "note": "Partial excerpt only — the full table is split across the five shards listed in chain.shards. Values are provisional internal coding; not for external citation."
+}

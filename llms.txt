@@ -7,6 +7,7 @@
 - Researcher Profile: https://snowd-zk.github.io/zksnowd-research/about/
 - Scope & Contact (경계·접점): https://snowd-zk.github.io/zksnowd-research/#boundaries
 - Interactive Cryptography Exhibit (Cryptopedia): https://snowd-zk.github.io/zksnowd-research/cryptopedia/
+- Anthropic crypto-notes 222개 한국어판 색인: https://snowd-zk.github.io/zksnowd-research/crypto-notes/
 - Full Archive Context: https://snowd-zk.github.io/zksnowd-research/llms-full.txt
 
 ## Start Here — Featured Monographs (대표 글 3편)
@@ -15,6 +16,7 @@
 - [021 | ZKP · 6분] [영지식증명 은행 결제에서 150억 수신처는 숨기고 보낸 은행만 공개하는 이유](https://snowd-zk.github.io/zksnowd-research/posts/banca-ditalia-zkp-interbank/) (기준일 2026-12-13) — 은행 간 결제에 영지식증명을 적용한 이탈리아 중앙은행 사례를 원문 기준으로 정리했습니다.
 - [003 | RWA · 4분] [토큰화 주식 샀는데 주주가 아니라고? IOSCO가 밝힌 93.8%의 함정](https://snowd-zk.github.io/zksnowd-research/posts/iosco-tokenization-2026/) (기준일 2026-11-29) — IOSCO 보고서의 93.8%가 무엇에 대한 비율인지부터 밝히고, 말할 수 있는 것과 없는 것을 나눴습니다.
 - [EX | 3D 전시] [크립토피디아 암호 도감 — 개념부터 보기](https://snowd-zk.github.io/zksnowd-research/cryptopedia/) — 카이사르 암호부터 AES·공개키·해시·양자 위협·양자내성암호(PQC)까지 9개 3D 전시 부스 실습
+- [CN | 222개 색인] [Anthropic crypto-notes 222개 한국어 ver](https://snowd-zk.github.io/zksnowd-research/crypto-notes/) — 제목·첫 문단 기준 한국어 1줄 요약과 1·2계층 분류. 원문은 각 행 링크.
 
 ## Scope, Contact & Independent Research Notice (경계·접점)
 

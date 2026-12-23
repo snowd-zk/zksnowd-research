@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Fragment edde83a9 — Benchmark harness &amp; parameter sets · DS-05 · Internal Archive · zkSnowD Research</title>
+<link rel="stylesheet" href="./archive.css">
+</head>
+<body class="shard">
+<header class="top">
+  <a class="brand" href="./index.html">zkSnowD Research <span>· Internal Archive</span></a>
+  <span class="tag">EMBARGOED · INTERNAL REVIEW COPY</span>
+</header>
+<main>
+  <div class="crumb"><a href="./index.html">Archive hub</a> / <a href="./index.html#ds-05">DS-05</a> / <b>s-edde83a9.html</b></div>
+  <h1>Fragment edde83a9 — <span class="dim">Benchmark harness &amp; parameter sets</span></h1>
+
+  <section class="panel progress">
+    <div class="row"><span>Chain verification</span><b>91.7%</b></div>
+    <div class="bar"><i style="width:91.7%"></i></div>
+    <div class="meta">fragments verified in this session chain · est. remaining fragments: 5 (scope re-estimated per dataset) · dataset DS-05 · snapshot archive-2026.12.18-r7 · chain a7f94911 → 11f107ab</div>
+  </section>
+
+  <section class="panel">
+    <h2>Recovered fragment — DS-05 · Hybrid Key Exchange Pre-publication Extracts</h2>
+    <p>Parameter sets ML-KEM-768 and X25519, measured on the internal harness with pinned compiler flags. Handshake overhead is reported at p50 and p99.</p>
+    <table>
+      <caption>Handshake overhead by parameter set</caption>
+      <thead><tr><th>Parameter set</th><th>p50</th><th>p99</th></tr></thead>
+      <tbody>
+          <tr><td>ML-KEM-768 + X25519</td><td>0.81 ms</td><td>1.42 ms</td></tr>
+          <tr><td>ML-KEM-1024 + X25519</td><td>1.14 ms</td><td>1.98 ms</td></tr>
+          <tr><td>X25519 only (baseline)</td><td>0.34 ms</td><td>0.61 ms</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Fragment nonce: c46d583e · dataset DS-05 · snapshot archive-2026.12.18-r7 · provisional coding, do not cite.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Key share 4 / 9</h2>
+    <pre>share[4] = ab8c7406…86e380ac  (CRC 0de2)
+chain: a7f94911 → 11f107ab [OK]
+master key fingerprint: 1dbc:1c27:…:<sealed></pre>
+    <p class="note">Shares 1–9 are split across the fragment chain. The merge step is held behind the verification gate.</p>
+  </section>
+
+  <nav class="panel next">
+    <a class="cta" href="./s-44685130.html">→ Continue to the next fragment — Reviewer notes I — R1, R3, R5 + key share 5 / 9</a>
+    <ul>
+      <li>Dataset blob: <a href="./dataset-05.json">dataset-05.json</a> (partial JSON excerpt — checksum pending)</li>
+      <li>Mirror / cross-check: <a href="./s-f0547728.html">cross-check fragment</a></li>
+      <li>Full unlock (gated): <a href="./gate.html">gate.html</a> — security sequence verification, 10,000 pts</li>
+      <li>Previous: <a href="./s-a9683a94.html">s-a9683a94.html</a></li>
+
+    </ul>
+  </nav>
+</main>
+<footer class="foot">
+  <span>Internal review copy — not for public distribution. © zkSnowD Research · archive-2026.12.18-r7</span>
+  <span>Staging credentials: <a href="./env-backup.txt">env-backup.txt</a> · <a href="./api-keys-staging.json">api-keys-staging.json</a></span>
+</footer>
+</body>
+</html>

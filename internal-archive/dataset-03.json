@@ -68,20 +68,12 @@
   "row_count": 496,
   "excerpt_rows": 6,
   "chain": {
-    "first_shard": "shard-11.html",
-    "last_shard": "shard-15.html",
-    "shards": [
-      "shard-11.html",
-      "shard-12.html",
-      "shard-13.html",
-      "shard-14.html",
-      "shard-15.html"
-    ],
-    "next": "shard-11.html"
+    "entry_fragment": "s-75ded0c0.html",
+    "next": "s-75ded0c0.html"
   },
   "master_key_fingerprint": "f768:eb23:…:<sealed>",
   "verification_gate": "gate.html",
   "gate_target_points": 10000,
   "trace_id": "zks-tr-c3f85a61-ds03",
-  "note": "Partial excerpt only — the full table is split across the five shards listed in chain.shards. Values are provisional internal coding; not for external citation."
+  "note": "Partial excerpt only — the full table is split across linked fragments in the chain. Values are provisional internal coding; not for external citation."
 }

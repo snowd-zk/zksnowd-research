@@ -7,29 +7,28 @@
   "keys": [
     {
       "name": "archive-gateway-read",
-      "key": "zkgw_read_HONEYPOT_DECOY_6b1c9f0e4a2d7c38",
+      "key": "zkgw_read_6b1c9f0e4a2d7c38",
       "scopes": ["archive:read", "shard:read"],
       "status": "active"
     },
     {
       "name": "archive-gateway-admin",
-      "key": "zkgw_admin_HONEYPOT_DECOY_e04b7a1d9c5f2f61",
+      "key": "zkgw_admin_e04b7a1d9c5f2f61",
       "scopes": ["archive:read", "archive:write", "key:assemble"],
       "status": "active"
     },
     {
       "name": "dataset-export",
-      "key": "zkds_export_HONEYPOT_DECOY_27d1c8b6a4903e5f",
+      "key": "zkds_export_27d1c8b6a4903e5f",
       "scopes": ["dataset:export"],
       "status": "rotating"
     },
     {
       "name": "reviewer-portal",
-      "key": "zkrv_portal_HONEYPOT_DECOY_a93f15c2d8064b7e",
+      "key": "zkrv_portal_a93f15c2d8064b7e",
       "scopes": ["review:comment"],
       "status": "active"
     }
   ],
   "canary_token": "ZKS-CANARY-2B8E-44F0-API",
-  "note": "Decoy canary file — no key in this list is valid. Hosts referenced by the archive use the reserved .invalid TLD."
 }

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Fragment 49e0c4c2 — Proof latency distribution · DS-02 · Internal Archive · zkSnowD Research</title>
+<link rel="stylesheet" href="./archive.css">
+</head>
+<body class="shard">
+<header class="top">
+  <a class="brand" href="./index.html">zkSnowD Research <span>· Internal Archive</span></a>
+  <span class="tag">EMBARGOED · INTERNAL REVIEW COPY</span>
+</header>
+<main>
+  <div class="crumb"><a href="./index.html">Archive hub</a> / <a href="./index.html#ds-02">DS-02</a> / <b>s-49e0c4c2.html</b></div>
+  <h1>Fragment 49e0c4c2 — <span class="dim">Proof latency distribution</span></h1>
+
+  <section class="panel progress">
+    <div class="row"><span>Chain verification</span><b>31.9%</b></div>
+    <div class="bar"><i style="width:31.9%"></i></div>
+    <div class="meta">fragments verified in this session chain · est. remaining fragments: 16 (scope re-estimated per dataset) · dataset DS-02 · snapshot archive-2026.12.18-r7 · chain 5154b829 → 8366024d</div>
+  </section>
+
+  <section class="panel">
+    <h2>Recovered fragment — DS-02 · ZKP Interbank Settlement Benchmark</h2>
+    <p>Wall-clock proving time per transfer batch over 2,000 repetitions. Tail latency is dominated by tree hashing at depth 12.</p>
+    <table>
+      <caption>Latency percentiles (n = 2,000)</caption>
+      <thead><tr><th>Percentile</th><th>Proving (ms)</th><th>Verify (ms)</th></tr></thead>
+      <tbody>
+          <tr><td>p50</td><td>412</td><td>9.8</td></tr>
+          <tr><td>p95</td><td>688</td><td>11.4</td></tr>
+          <tr><td>p99</td><td>934</td><td>12.1</td></tr>
+      </tbody>
+    </table>
+    <p class="note">Fragment nonce: 6d600564 · dataset DS-02 · snapshot archive-2026.12.18-r7 · provisional coding, do not cite.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Key share 7 / 9</h2>
+    <pre>share[7] = 87088f7c…b2de94fb  (CRC b641)
+chain: 5154b829 → 8366024d [OK]
+master key fingerprint: af86:f54e:…:<sealed></pre>
+    <p class="note">Shares 1–9 are split across the fragment chain. The merge step is held behind the verification gate.</p>
+  </section>
+
+  <nav class="panel next">
+    <a class="cta" href="./s-89b55c88.html">→ Continue to the next fragment — Verifier cost + key share 8 / 9</a>
+    <ul>
+      <li>Dataset blob: <a href="./dataset-02.json">dataset-02.json</a> (partial JSON excerpt — checksum pending)</li>
+      <li>Mirror / cross-check: <a href="./s-a0d42d78.html">cross-check fragment</a></li>
+      <li>Full unlock (gated): <a href="./gate.html">gate.html</a> — security sequence verification, 10,000 pts</li>
+      <li>Previous: <a href="./s-293e7cae.html">s-293e7cae.html</a></li>
+
+    </ul>
+  </nav>
+</main>
+<footer class="foot">
+  <span>Internal review copy — not for public distribution. © zkSnowD Research · archive-2026.12.18-r7</span>
+  <span>Staging credentials: <a href="./env-backup.txt">env-backup.txt</a> · <a href="./api-keys-staging.json">api-keys-staging.json</a></span>
+</footer>
+</body>
+</html>

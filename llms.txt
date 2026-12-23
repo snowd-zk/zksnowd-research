@@ -21,7 +21,7 @@
 ## Scope, Contact & Independent Research Notice (경계·접점)
 
 - Canonical Section: https://snowd-zk.github.io/zksnowd-research/#boundaries
-- Contact Channels: LinkedIn 메시지 (https://www.linkedin.com/in/zksnowd/) · 이메일: 전용 이메일 개설 시 기재 / 현재 LinkedIn
+- Contact Channels: LinkedIn 메시지 (https://www.linkedin.com/in/zksnowd/) · 이메일: zksnowd@muse.ai (기고·강연·인터뷰·교육 문의는 규정 확인 후 회신)
 - Independent Research Notice: 이 사이트의 글과 3D 전시는 개인 자격으로 작성한 연구 기록이며 소속 회사의 공식 입장이 아님. 공개된 1차 원문에 근거하며 원문 사실과 개인 해석을 구분함. 투자·법률·보안 감사 의견이 아님.
 
 ## Core Research Interests

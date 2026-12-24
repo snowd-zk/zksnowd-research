@@ -6,6 +6,41 @@
   <description>zkSnowD의 개인 연구 아카이브. 양자내성암호(PQC)·영지식증명(ZKP)과 디지털자산 보안(CBDC·STO·RWA)의 1차 원문을 근거와 한계 중심으로 정리합니다.</description>
   <language>ko-KR</language>
   <item>
+    <title>예금토큰과 TMMF 이종 원장 동시결제(DvP): MAS BLOOM 아키텍처</title>
+    <link>https://snowd-zk.github.io/zksnowd-research/posts/mas-bloom-whale-tmmf-deposit-dvp/</link>
+    <guid>https://snowd-zk.github.io/zksnowd-research/posts/mas-bloom-whale-tmmf-deposit-dvp/</guid>
+    <category>스테이블코인 및 기관 화폐</category>
+    <description>Whale Orchestration Protocol의 현금 선잠금 질권과 2중 대사 구조, 상용화 전 미공개 과제를 정리한다.</description>
+  </item>
+  <item>
+    <title>S&amp;P Global 블록체인 리스크 평가(VRA): 등급 상한과 L2 완결성</title>
+    <link>https://snowd-zk.github.io/zksnowd-research/posts/sp-global-blockchain-risk-vra/</link>
+    <guid>https://snowd-zk.github.io/zksnowd-research/posts/sp-global-blockchain-risk-vra/</guid>
+    <category>실물연계자산 및 기관 온체인 금융</category>
+    <description>S&amp;P VRA 12개 지표 심사에서 이더리움이 단독 1점, 베이스가 3점을 받은 구조와 기관 볼트 분리 기준을 정리한다.</description>
+  </item>
+  <item>
+    <title>크립토피디아 3D 암호 도감: 현대 암호학과 양자내성암호(PQC) 명세</title>
+    <link>https://snowd-zk.github.io/zksnowd-research/posts/cryptopedia-3d-interactive-guide/</link>
+    <guid>https://snowd-zk.github.io/zksnowd-research/posts/cryptopedia-3d-interactive-guide/</guid>
+    <category>양자내성암호 및 시스템 보안</category>
+    <description>브라우저 기반 9개 3D 암호 전시의 실시간 연산 명세와 AI 구현 공격 대 양자 대수 공격 분리 기준을 정리한다.</description>
+  </item>
+  <item>
+    <title>에이전틱 AI 27초 측면 이동 위협과 6A 자율 보안 프레임워크</title>
+    <link>https://snowd-zk.github.io/zksnowd-research/posts/accenture-cybersecurity-2026-ai-6a/</link>
+    <guid>https://snowd-zk.github.io/zksnowd-research/posts/accenture-cybersecurity-2026-ai-6a/</guid>
+    <category>양자내성암호 및 시스템 보안</category>
+    <description>액센츄어 2026 보고서의 2,275개 기업 조사 결과와 최단 27초 침투 대응용 6A 전환, 가역적 자율성 원칙을 정리한다.</description>
+  </item>
+  <item>
+    <title>AI가 앞당긴 6대 블록체인 양자내성암호(PQC) 전환 구조</title>
+    <link>https://snowd-zk.github.io/zksnowd-research/posts/helius-ai-blockchain-pqc-race/</link>
+    <guid>https://snowd-zk.github.io/zksnowd-research/posts/helius-ai-blockchain-pqc-race/</guid>
+    <category>양자내성암호 및 시스템 보안</category>
+    <description>AI 암호 약점 제보로 2027년 상반기로 당겨진 PQC 전환 시계와 6대 블록체인의 서명 교체 전략, 잔여 한계를 정리한다.</description>
+  </item>
+  <item>
     <title>양자내성암호 아직 먼 일일까? 싱가포르 은행과 결제망은 2027년 6월이 첫 시한입니다</title>
     <link>https://snowd-zk.github.io/zksnowd-research/posts/mas-quantum-safe-migration/</link>
     <guid>https://snowd-zk.github.io/zksnowd-research/posts/mas-quantum-safe-migration/</guid>

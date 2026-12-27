@@ -2,7 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /internal-archive/
 Disallow: /zksnowd-research/internal-archive/
-Sitemap: https://snowd-zk.github.io/zksnowd-research/sitemap.xml
+Sitemap: https://zksnowd.com/sitemap.xml
 
 User-agent: Googlebot
 Allow: /

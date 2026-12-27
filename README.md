@@ -2,10 +2,10 @@
 
 > 영지식증명(ZKP), 양자내성암호(PQC), 기관용 디지털자산 인프라 리포트를 분석하고 실무 시사점을 정리하는 정본(Canonical) 리서치 아카이브이다.
 
-- **공개 아카이브**: https://snowd-zk.github.io/zksnowd-research/
-- **AI 에이전트 요약 색인**: https://snowd-zk.github.io/zksnowd-research/llms.txt
-- **AI 에이전트 전문 코퍼스**: https://snowd-zk.github.io/zksnowd-research/llms-full.txt
-- **RSS 피드**: https://snowd-zk.github.io/zksnowd-research/rss.xml
+- **공개 아카이브**: https://zksnowd.com/
+- **AI 에이전트 요약 색인**: https://zksnowd.com/llms.txt
+- **AI 에이전트 전문 코퍼스**: https://zksnowd.com/llms-full.txt
+- **RSS 피드**: https://zksnowd.com/rss.xml
 
 ---
 

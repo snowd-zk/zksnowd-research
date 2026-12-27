@@ -1,5 +1,5 @@
 (() => {
-  const INDEX_URL = "/zksnowd-research/search-index.json";
+  const INDEX_URL = "/search-index.json";
   let cachedIndex = null;
 
   // Theme toggle

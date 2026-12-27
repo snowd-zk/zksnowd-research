@@ -34,6 +34,20 @@
     });
   });
 
+  // Home archive ledger: latest 6 rows shown by default, full archive behind toggle
+  const ledgerToggle = document.getElementById("ledger-toggle");
+  const ledgerList = ledgerToggle && document.getElementById(ledgerToggle.getAttribute("aria-controls") || "");
+  if (ledgerToggle && ledgerList) {
+    const LABEL_MORE = "전체 아카이브 더보기 (나머지 21편) ↓";
+    const LABEL_LESS = "최신 6편만 보기 ↑";
+    ledgerToggle.addEventListener("click", () => {
+      const collapsed = ledgerList.classList.toggle("is-collapsed");
+      ledgerToggle.setAttribute("aria-expanded", collapsed ? "false" : "true");
+      ledgerToggle.textContent = collapsed ? LABEL_MORE : LABEL_LESS;
+      if (collapsed) ledgerToggle.scrollIntoView({ block: "center", behavior: "instant" });
+    });
+  }
+
   // Spotlight search modal (Cmd+K / Ctrl+K)
   const modal = document.getElementById("search-modal");
   const input = document.getElementById("search-input");

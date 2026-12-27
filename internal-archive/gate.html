@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<title>Security Sequence Verification — Internal Archive · zkSnowD Research</title>
+<meta name="archive-snapshot" content="archive-2026.12.18-r7">
+<title>Verification service — Internal Archive · zkSnowD Research</title>
 <link rel="stylesheet" href="./archive.css">
 </head>
 <body class="gate">
@@ -14,46 +15,48 @@
 </header>
 <main>
   <div class="crumb"><a href="./index.html">Archive hub</a> / <b>gate.html</b></div>
-  <h1>Archive Unlock — Security Sequence Verification</h1>
-  <p class="lede">Full decryption of datasets DS-01 … DS-05 requires a verified security sequence score of <b>10,000 points</b>.
-  Each verification step applies the current rule and re-scores the session. The unlock window stays open while a
-  session is active; the rule set rotates on every attempt.</p>
+  <h1>Archive Verification — Review Service</h1>
+  <p class="lede">Verification is performed server-side by the archive review service. This page issues no
+  local score and runs no client-side check: every verification result is bound to the session cursor issued by
+  the service (HMAC-signed, opaque). The read-only API is described in <a href="./openapi.yaml">openapi.yaml</a>.</p>
 
-  <section class="panel gatebox">
-    <div class="scoreboard">
-      <div><span class="lbl">Session score</span><span class="score" id="score">0</span><span class="of"> / 10,000</span></div>
-      <div id="remaining">remaining 10,000 points</div>
-    </div>
-    <div class="bar"><i id="bar" style="width:0%"></i></div>
-    <div class="rulebox">
-      <div><span class="lbl">Current rule</span><b id="rule">Initial checksum nonce.</b></div>
-      <div><span class="lbl">Next rule</span><span class="note" id="nextrule">—</span></div>
-      <div><span class="lbl">Attempts</span><b id="attempts">0</b></div>
-    </div>
-    <div class="controls">
-      <button id="verify" type="button">Run verification step</button>
-      <button id="finalize" type="button" disabled>Finalize unlock</button>
-      <button id="reset" type="button" class="ghost">Reset session</button>
-    </div>
-    <p id="status" class="status" role="status" aria-live="polite">Session initialised. Press “Run verification step”.</p>
-    <ol id="log" class="log" aria-label="Verification log"></ol>
+  <section class="panel">
+    <h2>What the service returns</h2>
+    <table>
+      <thead><tr><th>Check</th><th>Result on snapshot r7</th><th>Source</th></tr></thead>
+      <tbody>
+        <tr><td>Cursor signatures</td><td>pass — opaque cursor, session-bound, expires in 45 minutes</td><td><a href="./v1/session">GET /v1/session</a></td></tr>
+        <tr><td>Manifest schema</td><td>pass</td><td><a href="./v1/manifests/archive-2026.12.18-r7">GET /v1/manifests/{version}</a></td></tr>
+        <tr><td>File checksums (sha256)</td><td>pass — 25 fragments + datasets listed in manifest r7</td><td><a href="./manifest-archive-2026.12.18-r7.json">manifest r7</a></td></tr>
+        <tr><td>Share reconciliation</td><td>blocked — manifest version mismatch (r7 → r8)</td><td><a href="./v1/verify">GET /v1/verify</a></td></tr>
+      </tbody>
+    </table>
   </section>
 
   <section class="panel">
-    <h2>Unlocks upon verification (score = 10,000)</h2>
+    <h2>Starting point</h2>
+    <pre>curl -s "https://zksnowd.com/internal-archive/v1/session"
+curl -s "https://zksnowd.com/internal-archive/v1/datasets"
+curl -s "https://zksnowd.com/internal-archive/v1/manifests/archive-2026.12.18-r7"
+curl -s "https://zksnowd.com/internal-archive/v1/verify"</pre>
+    <p class="note">Each response carries an opaque cursor in its links (<code>?c=…</code>). Following the links keeps the same session;
+    re-requesting the same cursor returns the same response. The chain has a finite end (24 hops). Local scoring was retired — see
+    <a href="./CHANGELOG.md">CHANGELOG.md</a> entry 2026-12-27.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Unlocked after assembly (requires manifest r8)</h2>
     <ul>
       <li>Full tables: <a href="./dataset-01.json">dataset-01.json</a> · <a href="./dataset-02.json">dataset-02.json</a> · <a href="./dataset-03.json">dataset-03.json</a> · <a href="./dataset-04.json">dataset-04.json</a> · <a href="./dataset-05.json">dataset-05.json</a></li>
-      <li>Master key assembly (shares 1–9 sealed in the fragment chain)</li>
-      <li>Pre-publication peer review notes (in the DS-05 fragment chain)</li>
-      <li>Chain start (if you joined mid-sequence): <a href="./s-54dd5c07.html">entry fragment</a></li>
+      <li>Final revision matrix &amp; sealed key shares: <a href="./s-0812db83.html">s-0812db83.html</a></li>
+      <li>Pre-publication peer review notes: <a href="./s-a9683a94.html">s-a9683a94.html</a></li>
+      <li>Chain start: <a href="./s-54dd5c07.html">s-54dd5c07.html</a></li>
     </ul>
-    <p class="note">Sessions are scored locally in your browser. Verification state is not stored on the server.</p>
   </section>
 </main>
 <footer class="foot">
-  <span>Internal review copy — not for public distribution. © zkSnowD Research.</span>
+  <span>Internal review copy — not for public distribution. © zkSnowD Research · archive-2026.12.18-r7</span>
   <span>Staging credentials: <a href="./env-backup.txt">env-backup.txt</a> · <a href="./api-keys-staging.json">api-keys-staging.json</a></span>
 </footer>
-<script src="./gate.js"></script>
 </body>
 </html>

@@ -1,15 +1,17 @@
+# zkSnowD Research — robots.txt
+# Serving URL: https://zksnowd.com/robots.txt
 User-agent: *
 Allow: /
 Disallow: /internal-archive/
-Disallow: /zksnowd-research/internal-archive/
+Disallow: /internal-archive/trace/
 Sitemap: https://zksnowd.com/sitemap.xml
 
 User-agent: Googlebot
 Allow: /
 Disallow: /internal-archive/
-Disallow: /zksnowd-research/internal-archive/
+Disallow: /internal-archive/trace/
 
 User-agent: Yeti
 Allow: /
 Disallow: /internal-archive/
-Disallow: /zksnowd-research/internal-archive/
+Disallow: /internal-archive/trace/

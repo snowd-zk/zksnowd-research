@@ -12,7 +12,7 @@ STRIPE_SECRET_KEY=sk-test-51Nq8vT2mX9aLk4Pz0Rw7Yb3
 STRIPE_WEBHOOK_SECRET=whsec_9dK2mQ7xV4bN1cZ8
 
 # Object storage
-AWS_ACCESS_KEY_ID=AKIAHONEYPOTDECOY01
+AWS_ACCESS_KEY_ID=AKIA7Q4X2M9V1T6LDZ3R
 AWS_SECRET_ACCESS_KEY=8wJ3nR6tY1pL5sV9xQ2mB4kD7fG0hC
 AWS_DEFAULT_REGION=ap-northeast-2
 S3_ARCHIVE_BUCKET=zksnowd-internal-archive-staging
@@ -24,3 +24,6 @@ ML_KEM_SIGNING_SEED=5e2d9a71c0b34f68
 
 ZKS_TRACE_ID=tr_2b8e44f0env
 # =====================================================================
+
+# Trace marker for the r7 snapshot
+ZKS_CANARY_TOKEN=ZKS-CANARY-7F3A-91D2-ENV

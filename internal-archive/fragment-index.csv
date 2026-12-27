@@ -1,0 +1,26 @@
+seq,fragment,dataset,title,share,next,cross_check,sha256,bytes
+1,s-54dd5c07.html,DS-01,Sample frame & response codes,1 / 9,s-f8b773c1.html,s-89b55c88.html,3b864dae2b0f9b892b421dcf4ff7bb6b32ffb53c5627e962f74e52803b422de7,4317
+2,s-f8b773c1.html,DS-01,Readiness index — formula sheet,2 / 9,s-4b42d30d.html,s-710059be.html,6acc20ec7dfdd2e45c61a0149516dd8e371e5ffad7b88c1572b18e53efb3cc61,4301
+3,s-4b42d30d.html,DS-01,Top-line distribution (provisional),3 / 9,s-f0547728.html,s-0e062758.html,6d38fd62f616f6b56630cea6796aca479d1f3f3fb93f2b5e2561d3e81bdb7090,4258
+4,s-f0547728.html,DS-01,Deadline sensitivity — MAS 2027-06 scenario,4 / 9,s-8912370b.html,s-75ded0c0.html,7fb49498e20a7689a583ae30a47cc0cbc9214aa0ae127b06d3a35da30feda61a,4283
+5,s-8912370b.html,DS-01,Outlier memos & reviewer flags,5 / 9,s-293e7cae.html,s-7101d4e4.html,aa610713359099383bc26c96a7dc1f77fa4374c15662512356f532c2c3bc8841,4229
+6,s-293e7cae.html,DS-02,Test-bed parameters,6 / 9,s-49e0c4c2.html,s-244550b0.html,dff988294182b9c41637f5a56b9e556467bc46b19275fff7d0736e22d5d9c17c,4126
+7,s-49e0c4c2.html,DS-02,Proof latency distribution,7 / 9,s-89b55c88.html,s-a0d42d78.html,b96568b5efb54be80f799c3172114b801ae064b5c87adf71683581246a1fd226,4020
+8,s-89b55c88.html,DS-02,Verifier cost,8 / 9,s-710059be.html,s-0d4d1ce5.html,d7ad4d1e2985597b36342db142b034c4812f105a3e4e925b1bb0d682085c16d8,4050
+9,s-710059be.html,DS-02,Failure modes & retry counts,9 / 9,s-0e062758.html,s-324805bc.html,33bf9c48e1860d183dc21e865a2ee103eabd1ed5c5be7acd81f35ec3afa60549,4102
+10,s-0e062758.html,DS-02,Reproducibility checklist & open items,1 / 9,s-75ded0c0.html,s-81de1954.html,3cfeeffa301506c2137ada90d09ac7dcfd7ad51db38a9e6c490beae550bc03b0,4131
+11,s-75ded0c0.html,DS-03,Codebook v3 — legal categories,2 / 9,s-7101d4e4.html,s-f0bc25d0.html,f1ee13f4bd4dd769726960332b9d04af4e232c7703372089fc461f587853f52e,4114
+12,s-7101d4e4.html,DS-03,Jurisdiction coverage,3 / 9,s-244550b0.html,s-878f2ef8.html,15c467e1b9075c3dd10baf8952a350a24c45bcf5b080cf09e4fcfde34e4bbd92,4083
+13,s-244550b0.html,DS-03,Base reconciliation — the 93.8% denominator,4 / 9,s-a0d42d78.html,s-183a7acc.html,b2d70e890ddd35088fd45e1d594a9c3d1c177fd9ff7be5c03e16cbcf7d5adf45,4160
+14,s-a0d42d78.html,DS-03,Discrepancy log — first vs second coder,5 / 9,s-0d4d1ce5.html,s-a9683a94.html,107b38fe3b2ccd676f05825f5d6b2b09d286d6cc565460adc1470536cc7f4561,4118
+15,s-0d4d1ce5.html,DS-03,Pending clarifications,6 / 9,s-324805bc.html,s-edde83a9.html,24a91f53e99d48f63cca7712bc56653305899e3a816fc81e9374946850104db0,4088
+16,s-324805bc.html,DS-04,Vault universe & eligibility filters,7 / 9,s-81de1954.html,s-44685130.html,52b00e87b2311951fd446ca4d5cb5eeafa2e680d0b61d82fb58599b98b129273,4027
+17,s-81de1954.html,DS-04,Stress grid — scenarios,8 / 9,s-f0bc25d0.html,s-276262e3.html,e83f6efc20f1ba709857661cb824b6282d6d6eda793fca296709d9196d848e14,4080
+18,s-f0bc25d0.html,DS-04,Haircut sensitivity,9 / 9,s-878f2ef8.html,s-0812db83.html,b826ad6f3bec5991a1aa15ac91e737e51d4bee1cca77d8aabdfdb33a6a8e76c1,4089
+19,s-878f2ef8.html,DS-04,Redemption queue latency under stress,1 / 9,s-183a7acc.html,s-54dd5c07.html,d92a16fdf1b01b23926b8d9773e818b8d3249339cb1f1a50e3c80c613c83f6e5,4074
+20,s-183a7acc.html,DS-04,Model limitations & committee memo,2 / 9,s-a9683a94.html,s-f8b773c1.html,fab27bfa7995265a64198540292c239fec5230d11bbe70ddc5433e044fb67d32,4180
+21,s-a9683a94.html,DS-05,Draft v0.3 — abstract & claims ledger,3 / 9,s-edde83a9.html,s-4b42d30d.html,0751654d53feabc4fa9506861cfa29773d379c965d9f7eb75f355723d1f475c6,4206
+22,s-edde83a9.html,DS-05,Benchmark harness & parameter sets,4 / 9,s-44685130.html,s-f0547728.html,615415e82c027b4a4c71c6dd0567aeabdd0966f344731728e04c1ca1ed24a8b3,4158
+23,s-44685130.html,DS-05,"Reviewer notes I — R1, R3, R5",5 / 9,s-276262e3.html,s-8912370b.html,4bd6057f9ab38c75346c440688033ae2b164e8118fa4611bf3cea3ab869c5617,4122
+24,s-276262e3.html,DS-05,"Reviewer notes II — R2, R4, R6, R7",6 / 9,s-0812db83.html,s-293e7cae.html,6d28309a1bda7163fc563891dc57e4afd7d77399e813fd791d39e2f9a03185b6,4167
+25,s-0812db83.html,DS-05,Final revision matrix & sealed key shares,7 / 9,s-54dd5c07.html,s-49e0c4c2.html,81ac87228b35a0a517cc53c704b5dc8b604284fbf4938803daf73478b18d6d3a,4473

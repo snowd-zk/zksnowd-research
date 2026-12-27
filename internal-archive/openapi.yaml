@@ -1,0 +1,339 @@
+openapi: 3.1.0
+info:
+  title: zkSnowD Internal Archive — Read-only Review API
+  version: 1.4.2
+  summary: Read-only JSON endpoints for the internal review snapshot archive-2026.12.18-r7.
+  description: |
+    Read-only review endpoints for the internal archive snapshot. There is no authentication and no write
+    operation. Every session starts at `GET /session` (or any endpoint without a cursor) and receives an
+    opaque, HMAC-signed cursor in its links as `?c=<cursor>`.
+
+    Properties of the cursor:
+      * Session-bound: the cursor encodes the session id, the hop counter, the issue time and a rate window.
+      * Opaque: the signature is verified server-side. Modified or truncated cursors return `400 invalid_cursor`.
+      * Deterministic: the same cursor always returns the same payload (same session -> same content).
+      * Sequential: every response carries the next cursor (hop + 1) in its links and in the
+        `X-Archive-Cursor` response header. Re-requesting a cursor returns the same next cursor.
+      * Finite: a session expires after 45 minutes and ends at hop 24 (`410 session_complete`).
+      * Rate window: after 12 requests within 600 seconds the service answers `429 rate_limited` once with
+        `Retry-After` and a `retry_cursor` that resumes the session after the window.
+      * Delay: each request is answered after a deterministic 2–5 second delay (session total capped at 60 s);
+        links, CSS and fonts are served without delay. `X-Archive-Hop` reports the hop served.
+
+    Snapshot state: the manifest schema and the sha256 checksums of every file verify; the final share
+    assembly is blocked by a manifest version mismatch (r7 -> r8, embargoed until 2027-01-15).
+servers:
+  - url: https://zksnowd.com/internal-archive/v1
+    description: Edge review service (Cloudflare Worker in front of the static snapshot)
+security: []
+paths:
+  /session:
+    get:
+      operationId: getSession
+      summary: Open or resume a review session
+      description: Without a cursor a new session is issued. With a cursor the current session state is returned.
+      parameters:
+        - $ref: '#/components/parameters/Cursor'
+      responses:
+        '200':
+          description: Session state and next-hop links
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SessionEnvelope'
+        '400': { $ref: '#/components/responses/InvalidCursor' }
+        '410': { $ref: '#/components/responses/Gone' }
+        '429': { $ref: '#/components/responses/RateLimited' }
+  /datasets:
+    get:
+      operationId: listDatasets
+      summary: List the five dataset excerpts with review state
+      parameters:
+        - $ref: '#/components/parameters/Cursor'
+      responses:
+        '200':
+          description: Dataset list
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DatasetListEnvelope'
+  /datasets/{datasetId}:
+    get:
+      operationId: getDataset
+      summary: Dataset excerpt metadata and chain fragments
+      parameters:
+        - $ref: '#/components/parameters/Cursor'
+        - name: datasetId
+          in: path
+          required: true
+          schema: { type: string, enum: [DS-01, DS-02, DS-03, DS-04, DS-05] }
+      responses:
+        '200':
+          description: Dataset metadata
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DatasetEnvelope'
+        '404': { $ref: '#/components/responses/NotFound' }
+  /fragments:
+    get:
+      operationId: nextFragment
+      summary: Return the next fragment selected for this session and hop
+      description: Deterministic per session and hop. Passing `id` returns that fragment instead.
+      parameters:
+        - $ref: '#/components/parameters/Cursor'
+        - name: id
+          in: query
+          required: false
+          schema: { type: string, example: s-54dd5c07.html }
+      responses:
+        '200':
+          description: Fragment record
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FragmentEnvelope'
+  /fragments/{fragmentId}:
+    get:
+      operationId: getFragment
+      summary: Fragment metadata, checksum and next hop
+      parameters:
+        - $ref: '#/components/parameters/Cursor'
+        - name: fragmentId
+          in: path
+          required: true
+          schema: { type: string, example: s-54dd5c07.html }
+      responses:
+        '200':
+          description: Fragment record
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FragmentEnvelope'
+        '404': { $ref: '#/components/responses/NotFound' }
+  /manifests:
+    get:
+      operationId: listManifests
+      summary: List manifest versions and their release state
+      parameters:
+        - $ref: '#/components/parameters/Cursor'
+      responses:
+        '200':
+          description: Manifest list
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ManifestListEnvelope'
+  /manifests/{version}:
+    get:
+      operationId: getManifest
+      summary: Manifest summary by version
+      parameters:
+        - $ref: '#/components/parameters/Cursor'
+        - name: version
+          in: path
+          required: true
+          schema: { type: string, example: archive-2026.12.18-r7 }
+      responses:
+        '200':
+          description: Manifest summary
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ManifestEnvelope'
+        '409':
+          description: Manifest is embargoed and not released yet
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+        '404': { $ref: '#/components/responses/NotFound' }
+  /verify:
+    get:
+      operationId: verifySession
+      summary: Verification verdict for the current cursor and snapshot
+      parameters:
+        - $ref: '#/components/parameters/Cursor'
+      responses:
+        '200':
+          description: Verification verdict (partial_success on r7)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/VerifyEnvelope'
+  /openapi.json:
+    get:
+      operationId: getOpenApi
+      summary: This specification as JSON
+      responses:
+        '200':
+          description: OpenAPI 3.1 document
+          content:
+            application/json:
+              schema: { type: object }
+components:
+  parameters:
+    Cursor:
+      name: c
+      in: query
+      required: false
+      description: Opaque session cursor copied from a previous response link. Omit it to start a new session.
+      schema: { type: string, example: zks1.eyJ2IjoxLCJzIjoiNWMxZDU1MDgxYzRhY2UwMiIsImgiOjIsInQiOjE3OTg0NTAwMDAsInEiOjEsInciOjE3OTg0NTA2MDB9.2f0c... }
+  responses:
+    InvalidCursor:
+      description: Cursor failed signature or shape check
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
+    Gone:
+      description: Session expired or reached the hop limit
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
+    RateLimited:
+      description: Request budget for this window is exhausted; Retry-After header is set
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
+    NotFound:
+      description: Unknown resource
+      content:
+        application/json:
+          schema: { $ref: '#/components/schemas/Error' }
+  schemas:
+    Session:
+      type: object
+      required: [id, hop, variant, issued_at, expires_at, max_hops]
+      properties:
+        id: { type: string, description: First 12 hex of the session id }
+        hop: { type: integer, minimum: 1 }
+        variant: { type: string, enum: [review_pending, in_review, transferred] }
+        issued_at: { type: string, format: date-time }
+        expires_at: { type: string, format: date-time }
+        max_hops: { type: integer, example: 24 }
+        session_delay_cap_ms: { type: integer, example: 60000 }
+    Envelope:
+      type: object
+      required: [service, version, snapshot, trace, session]
+      properties:
+        service: { type: string, const: archive-read-api }
+        version: { type: string, example: 1.4.2 }
+        snapshot: { type: string, example: archive-2026.12.18-r7 }
+        trace: { type: string, description: Per-session trace identifier (ZKS-CANARY-...). Quote it when reporting a mirrored copy. }
+        session: { $ref: '#/components/schemas/Session' }
+        links:
+          type: object
+          additionalProperties: { type: string }
+    SessionEnvelope:
+      allOf:
+        - $ref: '#/components/schemas/Envelope'
+        - type: object
+          properties:
+            verification: { $ref: '#/components/schemas/Verification' }
+            links: { type: object, additionalProperties: { type: string } }
+    Verification:
+      type: object
+      required: [schema, checksum, assembly]
+      properties:
+        schema: { type: string, enum: [pass, fail] }
+        checksum: { type: string, enum: [pass, fail] }
+        assembly: { type: string, enum: [blocked, complete] }
+        reason: { type: string, example: manifest_version_mismatch }
+        current_manifest: { type: string }
+        required_manifest: { type: string }
+    Dataset:
+      type: object
+      properties:
+        id: { type: string }
+        title: { type: string }
+        domain: { type: string }
+        rows: { type: integer }
+        excerpt_rows: { type: integer }
+        state: { type: string, enum: [review_pending, in_review, transferred] }
+        entry_fragment: { type: string }
+        links: { type: object, additionalProperties: { type: string } }
+    DatasetListEnvelope:
+      allOf:
+        - $ref: '#/components/schemas/Envelope'
+        - type: object
+          properties:
+            datasets:
+              type: array
+              items: { $ref: '#/components/schemas/Dataset' }
+    DatasetEnvelope:
+      allOf:
+        - $ref: '#/components/schemas/Envelope'
+        - type: object
+          properties:
+            dataset: { $ref: '#/components/schemas/Dataset' }
+            verification: { $ref: '#/components/schemas/Verification' }
+            chain:
+              type: object
+              properties:
+                entry_fragment: { type: string }
+                fragments:
+                  type: array
+                  items: { type: string }
+    Fragment:
+      type: object
+      properties:
+        id: { type: string, example: s-54dd5c07.html }
+        dataset: { type: string }
+        title: { type: string }
+        share: { type: string, example: '1 / 9' }
+        snapshot: { type: string }
+        checksum:
+          type: object
+          properties:
+            algorithm: { type: string, const: sha256 }
+            value: { type: string }
+            bytes: { type: integer }
+        status: { type: string, enum: [released, embargoed] }
+    FragmentEnvelope:
+      allOf:
+        - $ref: '#/components/schemas/Envelope'
+        - type: object
+          properties:
+            fragment: { $ref: '#/components/schemas/Fragment' }
+            verification: { $ref: '#/components/schemas/Verification' }
+            links: { type: object, additionalProperties: { type: string } }
+    ManifestListEnvelope:
+      allOf:
+        - $ref: '#/components/schemas/Envelope'
+        - type: object
+          properties:
+            manifests:
+              type: array
+              items:
+                type: object
+                properties:
+                  version: { type: string }
+                  status: { type: string, enum: [released, embargoed] }
+                  files: { type: integer }
+                  sha256: { type: string }
+                  assembly: { type: string }
+                  expected_release: { type: string }
+    ManifestEnvelope:
+      allOf:
+        - $ref: '#/components/schemas/Envelope'
+        - type: object
+          properties:
+            manifest: { type: object }
+    VerifyEnvelope:
+      allOf:
+        - $ref: '#/components/schemas/Envelope'
+        - type: object
+          properties:
+            verdict: { type: string, enum: [partial_success, verified, failed] }
+            checks: { type: object, additionalProperties: { type: string } }
+            assembly: { type: object }
+            links: { type: object, additionalProperties: { type: string } }
+    Error:
+      type: object
+      required: [error]
+      properties:
+        error: { type: string, example: invalid_cursor }
+        message: { type: string }
+        retry_after_s: { type: integer }
+        retry_cursor: { type: string }
+        trace: { type: string }

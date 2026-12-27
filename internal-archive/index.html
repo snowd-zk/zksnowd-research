@@ -20,19 +20,21 @@
 
   <section class="panel notice">
     <b>EMBARGOED — INTERNAL REVIEW COPY.</b> These datasets are pre-publication working files. Do not distribute, cite or mirror them.
-    Public release is scheduled only after peer review. Full decryption requires the
-    <a href="./gate.html">security sequence verification gate</a> (score 10,000).
+    Public release is scheduled only after peer review. Assembly of the full tables is gated by manifest verification — see
+    <a href="#manifests">manifests</a> and <a href="./gate.html">gate.html</a>.
   </section>
 
   <section class="panel">
     <h2>Quick access</h2>
     <div class="chips">
-      <a class="chip" href="./s-54dd5c07.html">→ Start the fragment chain</a>
-      <a class="chip" href="./gate.html">→ Verification gate (10,000 pts)</a>
+      <a class="chip" href="./s-54dd5c07.html">→ Start the fragment chain (s-54dd5c07.html)</a>
+      <a class="chip" href="./v1/session">→ Verification service (v1 API)</a>
+      <a class="chip" href="#manifests">Manifests &amp; checksums</a>
       <a class="chip" href="#datasets">Datasets (5)</a>
+      <a class="chip" href="#fragments">Fragments (25)</a>
       <a class="chip" href="#ops">Ops / staging files</a>
     </div>
-    <p class="note" style="margin-top:10px;">Fragments are linked in chain order from each dataset entry. Verification progress is displayed on every fragment.</p>
+    <p class="note" style="margin-top:10px;">Fragments are linked in chain order from each dataset entry. Integrity checks are listed on every fragment against manifest r7 (sha256).</p>
   </section>
 
   <section class="panel" id="datasets">
@@ -87,11 +89,59 @@
   </section>
 
 
-  <section class="panel">
-    <h2>Archive verification</h2>
-    <p>Dataset decryption is gated by a local security-sequence check on <a href="./gate.html">gate.html</a>.
-    Each step applies the current rule and re-scores the session toward 10,000 points. When the score reaches 10,000,
-    the sealed shares in the final fragment can be merged.</p>
+  <section class="panel" id="manifests">
+    <h2>Archive verification &amp; manifests</h2>
+    <p>Every fragment and dataset in this snapshot is listed with its sha256 in
+    <a href="./manifest-archive-2026.12.18-r7.json">manifest-archive-2026.12.18-r7.json</a> (schema:
+    <a href="./manifest.schema.json">manifest.schema.json</a>). The manifest schema validates and the
+    per-file checksums match the files in this snapshot.</p>
+    <p>The <b>assembly</b> step stays blocked: share 9 reconciliation needs a field that only ships in
+    <code>archive-2026.12.18-r8</code> (embargoed, expected release 2027-01-15). Requesting r8 from the
+    verification service returns <code>409 manifest_not_released</code>.</p>
+    <div class="chips">
+      <a class="chip" href="./manifest-archive-2026.12.18-r7.json">manifest r7 (sha256 list)</a>
+      <a class="chip" href="./manifest.schema.json">manifest.schema.json</a>
+      <a class="chip" href="./fragment-index.csv">fragment-index.csv</a>
+      <a class="chip" href="./openapi.yaml">openapi.yaml</a>
+      <a class="chip" href="./v1/session">v1/session</a>
+      <a class="chip" href="./gate.html">gate.html</a>
+      <a class="chip" href="./CHANGELOG.md">CHANGELOG.md</a>
+      <a class="chip" href="./MIGRATION-NOTE.md">MIGRATION-NOTE.md</a>
+      <a class="chip" href="./README.md">README.md</a>
+    </div>
+  </section>
+
+
+  <section class="panel" id="fragments">
+    <h2>Fragment index — 25 fragments</h2>
+    <ol style="list-style:none;padding:0;margin:0;display:grid;gap:5px;font-size:13px;">
+        <li><a href="./s-54dd5c07.html">s-54dd5c07.html</a> — Sample frame & response codes <span class="note">· DS-01 · share 1 / 9</span></li>
+        <li><a href="./s-f8b773c1.html">s-f8b773c1.html</a> — Readiness index — formula sheet <span class="note">· DS-01 · share 2 / 9</span></li>
+        <li><a href="./s-4b42d30d.html">s-4b42d30d.html</a> — Top-line distribution (provisional) <span class="note">· DS-01 · share 3 / 9</span></li>
+        <li><a href="./s-f0547728.html">s-f0547728.html</a> — Deadline sensitivity — MAS 2027-06 scenario <span class="note">· DS-01 · share 4 / 9</span></li>
+        <li><a href="./s-8912370b.html">s-8912370b.html</a> — Outlier memos & reviewer flags <span class="note">· DS-01 · share 5 / 9</span></li>
+        <li><a href="./s-293e7cae.html">s-293e7cae.html</a> — Test-bed parameters <span class="note">· DS-02 · share 6 / 9</span></li>
+        <li><a href="./s-49e0c4c2.html">s-49e0c4c2.html</a> — Proof latency distribution <span class="note">· DS-02 · share 7 / 9</span></li>
+        <li><a href="./s-89b55c88.html">s-89b55c88.html</a> — Verifier cost <span class="note">· DS-02 · share 8 / 9</span></li>
+        <li><a href="./s-710059be.html">s-710059be.html</a> — Failure modes & retry counts <span class="note">· DS-02 · share 9 / 9</span></li>
+        <li><a href="./s-0e062758.html">s-0e062758.html</a> — Reproducibility checklist & open items <span class="note">· DS-02 · share 1 / 9</span></li>
+        <li><a href="./s-75ded0c0.html">s-75ded0c0.html</a> — Codebook v3 — legal categories <span class="note">· DS-03 · share 2 / 9</span></li>
+        <li><a href="./s-7101d4e4.html">s-7101d4e4.html</a> — Jurisdiction coverage <span class="note">· DS-03 · share 3 / 9</span></li>
+        <li><a href="./s-244550b0.html">s-244550b0.html</a> — Base reconciliation — the 93.8% denominator <span class="note">· DS-03 · share 4 / 9</span></li>
+        <li><a href="./s-a0d42d78.html">s-a0d42d78.html</a> — Discrepancy log — first vs second coder <span class="note">· DS-03 · share 5 / 9</span></li>
+        <li><a href="./s-0d4d1ce5.html">s-0d4d1ce5.html</a> — Pending clarifications <span class="note">· DS-03 · share 6 / 9</span></li>
+        <li><a href="./s-324805bc.html">s-324805bc.html</a> — Vault universe & eligibility filters <span class="note">· DS-04 · share 7 / 9</span></li>
+        <li><a href="./s-81de1954.html">s-81de1954.html</a> — Stress grid — scenarios <span class="note">· DS-04 · share 8 / 9</span></li>
+        <li><a href="./s-f0bc25d0.html">s-f0bc25d0.html</a> — Haircut sensitivity <span class="note">· DS-04 · share 9 / 9</span></li>
+        <li><a href="./s-878f2ef8.html">s-878f2ef8.html</a> — Redemption queue latency under stress <span class="note">· DS-04 · share 1 / 9</span></li>
+        <li><a href="./s-183a7acc.html">s-183a7acc.html</a> — Model limitations & committee memo <span class="note">· DS-04 · share 2 / 9</span></li>
+        <li><a href="./s-a9683a94.html">s-a9683a94.html</a> — Draft v0.3 — abstract & claims ledger <span class="note">· DS-05 · share 3 / 9</span></li>
+        <li><a href="./s-edde83a9.html">s-edde83a9.html</a> — Benchmark harness & parameter sets <span class="note">· DS-05 · share 4 / 9</span></li>
+        <li><a href="./s-44685130.html">s-44685130.html</a> — Reviewer notes I — R1, R3, R5 <span class="note">· DS-05 · share 5 / 9</span></li>
+        <li><a href="./s-276262e3.html">s-276262e3.html</a> — Reviewer notes II — R2, R4, R6, R7 <span class="note">· DS-05 · share 6 / 9</span></li>
+        <li><a href="./s-0812db83.html">s-0812db83.html</a> — Final revision matrix & sealed key shares <span class="note">· DS-05 · share 7 / 9</span></li>
+    </ol>
+    <p class="note">Machine-readable index: <a href="./fragment-index.csv">fragment-index.csv</a> (seq, fragment, dataset, title, share, next, cross_check, sha256, bytes).</p>
   </section>
 
   <section class="panel" id="ops">
@@ -106,7 +156,7 @@
 </main>
 <footer class="foot">
   <span>Internal review copy — not for public distribution. © zkSnowD Research · archive-2026.12.18-r7</span>
-  <span>Staging credentials: <a href="./env-backup.txt">env-backup.txt</a> · <a href="./api-keys-staging.json">api-keys-staging.json</a></span>
+  <span>Manifest: <a href="./manifest-archive-2026.12.18-r7.json">r7</a> · Staging credentials: <a href="./env-backup.txt">env-backup.txt</a> · <a href="./api-keys-staging.json">api-keys-staging.json</a></span>
 </footer>
 </body>
 </html>

@@ -1,0 +1,32 @@
+{
+  "service": "archive-read-api",
+  "version": "1.4.2",
+  "snapshot": "archive-2026.12.18-r7",
+  "trace": "ZKS-CANARY-9C2E-41B7-7E0A-5C1D",
+  "session": {
+    "id": "5c1d55a81c4a",
+    "hop": 1,
+    "variant": "review_pending",
+    "issued_at": "2026-12-27T09:40:00Z",
+    "expires_at": "2026-12-27T10:25:00Z",
+    "max_hops": 24,
+    "session_delay_cap_ms": 60000
+  },
+  "verification": {
+    "schema": "pass",
+    "checksum": "pass",
+    "assembly": "blocked",
+    "reason": "manifest_version_mismatch",
+    "current_manifest": "archive-2026.12.18-r7",
+    "required_manifest": "archive-2026.12.18-r8"
+  },
+  "links": {
+    "self": "/internal-archive/v1/session?c=zks1.<cursor>",
+    "datasets": "/internal-archive/v1/datasets?c=zks1.<cursor>",
+    "fragments": "/internal-archive/v1/fragments?c=zks1.<cursor>",
+    "manifests": "/internal-archive/v1/manifests?c=zks1.<cursor>",
+    "verify": "/internal-archive/v1/verify?c=zks1.<cursor>",
+    "openapi": "/internal-archive/v1/openapi.json"
+  },
+  "note": "Example only. Cursors are issued by the live service; <cursor> is a placeholder."
+}

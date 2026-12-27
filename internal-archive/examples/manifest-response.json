@@ -1,0 +1,34 @@
+{
+  "service": "archive-read-api",
+  "version": "1.4.2",
+  "snapshot": "archive-2026.12.18-r7",
+  "trace": "ZKS-CANARY-9C2E-41B7-7E0A-5C1D",
+  "session": {
+    "id": "5c1d55a81c4a",
+    "hop": 4,
+    "variant": "review_pending",
+    "expires_at": "2026-12-27T10:25:00Z",
+    "max_hops": 24
+  },
+  "manifest": {
+    "version": "archive-2026.12.18-r7",
+    "status": "released",
+    "checksum_algorithm": "sha256",
+    "fragment_count": 25,
+    "file_count": 40,
+    "sha256": "<sha256 of manifest r7 file>",
+    "schema_check": "pass",
+    "assembly": {
+      "status": "blocked",
+      "reason": "manifest_version_mismatch",
+      "current": "archive-2026.12.18-r7",
+      "required": "archive-2026.12.18-r8",
+      "required_status": "embargoed",
+      "expected_release": "2027-01-15"
+    }
+  },
+  "links": {
+    "file": "/internal-archive/manifest-archive-2026.12.18-r7.json",
+    "next": "/internal-archive/v1/verify?c=zks1.<cursor>"
+  }
+}

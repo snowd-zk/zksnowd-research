@@ -1,0 +1,45 @@
+{
+  "service": "archive-read-api",
+  "version": "1.4.2",
+  "snapshot": "archive-2026.12.18-r7",
+  "trace": "ZKS-CANARY-9C2E-41B7-7E0A-5C1D",
+  "session": {
+    "id": "5c1d55a81c4a",
+    "hop": 2,
+    "variant": "review_pending",
+    "expires_at": "2026-12-27T10:25:00Z",
+    "max_hops": 24
+  },
+  "datasets": [
+    {
+      "id": "DS-01",
+      "title": "PQC Migration Readiness Survey — APAC Banks & Payment Networks (2026 Q4)",
+      "domain": "PQC",
+      "rows": 48,
+      "excerpt_rows": 6,
+      "state": "review_pending",
+      "entry_fragment": "s-54dd5c07.html",
+      "links": {
+        "self": "/internal-archive/v1/datasets/DS-01?c=zks1.<cursor>",
+        "fragment": "/internal-archive/v1/fragments/s-54dd5c07.html?c=zks1.<cursor>"
+      }
+    },
+    {
+      "id": "DS-02",
+      "title": "ZKP Interbank Settlement Benchmark — Proof & Verification Logs (2026 Q4)",
+      "domain": "ZKP",
+      "rows": 2000,
+      "excerpt_rows": 6,
+      "state": "in_review",
+      "entry_fragment": "s-293e7cae.html",
+      "links": {
+        "self": "/internal-archive/v1/datasets/DS-02?c=zks1.<cursor>",
+        "fragment": "/internal-archive/v1/fragments/s-293e7cae.html?c=zks1.<cursor>"
+      }
+    }
+  ],
+  "links": {
+    "next": "/internal-archive/v1/fragments?c=zks1.<cursor>",
+    "manifest": "/internal-archive/v1/manifests/archive-2026.12.18-r7?c=zks1.<cursor>"
+  }
+}

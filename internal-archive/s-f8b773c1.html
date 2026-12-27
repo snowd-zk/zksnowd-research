@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="archive-snapshot" content="archive-2026.12.18-r7">
+<meta name="archive-fragment" content="s-f8b773c1">
 <title>Fragment f8b773c1 — Readiness index — formula sheet · DS-01 · Internal Archive · zkSnowD Research</title>
 <link rel="stylesheet" href="./archive.css">
 </head>
@@ -16,10 +18,17 @@
   <div class="crumb"><a href="./index.html">Archive hub</a> / <a href="./index.html#ds-01">DS-01</a> / <b>s-f8b773c1.html</b></div>
   <h1>Fragment f8b773c1 — <span class="dim">Readiness index — formula sheet</span></h1>
 
-  <section class="panel progress">
-    <div class="row"><span>Chain verification</span><b>13.8%</b></div>
-    <div class="bar"><i style="width:13.8%"></i></div>
-    <div class="meta">fragments verified in this session chain · est. remaining fragments: 22 (scope re-estimated per dataset) · dataset DS-01 · snapshot archive-2026.12.18-r7 · chain f49a30d1 → a6d09361</div>
+  <section class="panel">
+    <h2>Integrity status</h2>
+    <table>
+      <thead><tr><th>Check</th><th>Result</th><th>Reference</th></tr></thead>
+      <tbody>
+        <tr><td>Manifest schema</td><td>pass</td><td><a href="./manifest.schema.json">manifest.schema.json</a></td></tr>
+        <tr><td>File checksum (sha256)</td><td>listed — compare after download</td><td><a href="./manifest-archive-2026.12.18-r7.json">manifest r7</a> → files["s-f8b773c1.html"]</td></tr>
+        <tr><td>Share assembly</td><td>blocked — manifest version mismatch</td><td>requires <code>archive-2026.12.18-r8</code> (embargoed)</td></tr>
+      </tbody>
+    </table>
+    <p class="note">dataset DS-01 · snapshot archive-2026.12.18-r7 · chain  f49a30d1 → a6d09361 · index seq 2 in <a href="./fragment-index.csv">fragment-index.csv</a></p>
   </section>
 
   <section class="panel">
@@ -43,17 +52,18 @@
     <pre>share[2] = 9536013e…a1fadee8  (CRC 00b8)
 chain: f49a30d1 → a6d09361 [OK]
 master key fingerprint: b2e9:a03a:…:<sealed></pre>
-    <p class="note">Shares 1–9 are split across the fragment chain. The merge step is held behind the verification gate.</p>
+    <p class="note">Shares 1–9 are split across the fragment chain. Reconciliation of share 9 is blocked: the matching vector ships in manifest archive-2026.12.18-r8 (embargoed; see CHANGELOG.md).</p>
   </section>
 
   <nav class="panel next">
     <a class="cta" href="./s-4b42d30d.html">→ Continue to the next fragment — Top-line distribution (provisional) + key share 3 / 9</a>
     <ul>
-      <li>Dataset blob: <a href="./dataset-01.json">dataset-01.json</a> (partial JSON excerpt — checksum pending)</li>
-      <li>Mirror / cross-check: <a href="./s-710059be.html">cross-check fragment</a></li>
-      <li>Full unlock (gated): <a href="./gate.html">gate.html</a> — security sequence verification, 10,000 pts</li>
+      <li>Dataset excerpt: <a href="./dataset-01.json">dataset-01.json</a> (partial excerpt — checksum in manifest r7)</li>
+      <li>Cross-check fragment: <a href="./s-710059be.html">s-710059be.html</a></li>
+      <li>Verification service (read-only): <a href="./v1/session">/internal-archive/v1/session</a> · spec <a href="./openapi.yaml">openapi.yaml</a></li>
+      <li>Verification notes: <a href="./gate.html">gate.html</a></li>
       <li>Previous: <a href="./s-54dd5c07.html">s-54dd5c07.html</a></li>
-
+      <li class="note">Manifest entry: archive-2026.12.18-r7 · seq 2 · successor: s-4b42d30d.html</li>
     </ul>
   </nav>
 </main>

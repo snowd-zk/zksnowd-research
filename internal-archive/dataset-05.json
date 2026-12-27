@@ -55,11 +55,29 @@
   "excerpt_rows": 6,
   "chain": {
     "entry_fragment": "s-a9683a94.html",
-    "next": "s-a9683a94.html"
+    "next": "s-a9683a94.html",
+    "fragments": [
+      "s-a9683a94.html",
+      "s-edde83a9.html",
+      "s-44685130.html",
+      "s-276262e3.html",
+      "s-0812db83.html"
+    ]
   },
   "master_key_fingerprint": "1dbc:1c27:…:<sealed>",
   "verification_gate": "gate.html",
-  "gate_target_points": 10000,
   "trace_id": "zks-tr-e5b62d84-ds05",
-  "note": "Partial excerpt only — the full table is split across linked fragments in the chain. Values are provisional internal coding; not for external citation."
+  "note": "Partial excerpt only — the full table is split across linked fragments in the chain. Values are provisional internal coding; not for external citation. Assembly of the full table is blocked until manifest archive-2026.12.18-r8 is released.",
+  "manifest": "manifest-archive-2026.12.18-r7.json",
+  "canary_trace": "ZKS-CANARY-7F3A-91D2-ARC",
+  "verification": {
+    "schema": "pass",
+    "checksum": "pass (compare against manifest r7)",
+    "assembly": "blocked",
+    "reason": "manifest_version_mismatch",
+    "current_manifest": "archive-2026.12.18-r7",
+    "required_manifest": "archive-2026.12.18-r8",
+    "required_manifest_status": "embargoed",
+    "expected_release": "2027-01-15"
+  }
 }

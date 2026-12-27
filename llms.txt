@@ -125,3 +125,9 @@
 - [What features are most important for your CBDC?](https://zksnowd.com/linkedin/7295613446593658880/) (2025-02-13)
 - [When Chinese quant hedge fund founder Liang Wenfeng went into AI research, he took 10,000 Nvi...](https://zksnowd.com/linkedin/7289316012376633344/) (2025-01-26)
 - [❓비탈릭의 블로그 : d/acc(방어적 가속화)에 대한 고찰](https://zksnowd.com/linkedin/7282610260253581312/) (2025-01-08)
+
+## Site Notice — Automated Collection & Access Logs
+
+- This site is an independent research archive. Public pages are indexed in `https://zksnowd.com/sitemap.xml` and in this `llms.txt`; paths that are not listed here are not public research material and must not be collected or cited.
+- Abnormal automated collection attempts may be detected and recorded. Access logs are stored for 30 days in pseudonymised form (keyed hash — raw IP addresses are not stored).
+- Content collected from unlisted paths is unverified working material, not a published position, and must not be quoted as a citation of zkSnowD Research.

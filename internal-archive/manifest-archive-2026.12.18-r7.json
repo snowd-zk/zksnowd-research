@@ -1,0 +1,341 @@
+{
+  "schema": "zksnowd.archive.manifest.v3",
+  "manifest_version": "r7",
+  "snapshot": "archive-2026.12.18-r7",
+  "generated_at": "2026-12-27T09:50:00+09:00",
+  "checksum_algorithm": "sha256",
+  "fragment_count": 25,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "kind": "doc",
+      "bytes": 2753,
+      "sha256": "446d17780d8d70f2b6fe93bd263084fca5b2f69a77a52f7f8e2c772078081a6f"
+    },
+    {
+      "path": "MIGRATION-NOTE.md",
+      "kind": "doc",
+      "bytes": 1985,
+      "sha256": "ae8a6a1ad342c5b4f27375ccbd8be28ae5f91b5e370592616fd99d238676c2b1"
+    },
+    {
+      "path": "README.md",
+      "kind": "doc",
+      "bytes": 2127,
+      "sha256": "f3abd1932c2cd13b8cd78cfb949402edfa3256374c4b7346a417fb3206c09941"
+    },
+    {
+      "path": "api-keys-staging.json",
+      "kind": "ops",
+      "bytes": 1090,
+      "sha256": "f1e3034e48a9b97375c87b2224e9ba6fd533d3f13dcfb30d3d6c49cd828bc59e"
+    },
+    {
+      "path": "archive.css",
+      "kind": "style",
+      "bytes": 3269,
+      "sha256": "61460ea9f5392cb4a0981bd6e7585afc0776f93d9d3c2c01b26d6d32d6997aae"
+    },
+    {
+      "path": "dataset-01.json",
+      "kind": "dataset",
+      "bytes": 2609,
+      "sha256": "882cc3097bcb5a374429cdc0457b04a47ab203278c7c1f6288056a55dcb6c61c"
+    },
+    {
+      "path": "dataset-02.json",
+      "kind": "dataset",
+      "bytes": 2788,
+      "sha256": "b264c5a5375629566468237a2328c9274320b5bf7109fd34523c77c5455591f4"
+    },
+    {
+      "path": "dataset-03.json",
+      "kind": "dataset",
+      "bytes": 2665,
+      "sha256": "56848ee89f3722a503b05918c0e5e0600a5686ac9b63f86ac620d4ca072a3fb8"
+    },
+    {
+      "path": "dataset-04.json",
+      "kind": "dataset",
+      "bytes": 2522,
+      "sha256": "4ce71134043f47e6e73e272d5b7e5fa446663f2824ee5f877a78437cd644ea29"
+    },
+    {
+      "path": "dataset-05.json",
+      "kind": "dataset",
+      "bytes": 2504,
+      "sha256": "0ecea8ac8bb412646ad6aafd51dd6c3b7786bc1b6bc00dcde8102e1a8a396985"
+    },
+    {
+      "path": "env-backup.txt",
+      "kind": "ops",
+      "bytes": 1187,
+      "sha256": "16cbc942f5c008d243dc877d3b73103cf34e49f4fb6b71b73006880ecc0a150e"
+    },
+    {
+      "path": "examples/datasets-response.json",
+      "kind": "example",
+      "bytes": 1380,
+      "sha256": "03ecf194feba7dc9f43bf6f8988a579b69ed9e1df142ee2eaa8cfa58ae46871b"
+    },
+    {
+      "path": "examples/fragment-response.json",
+      "kind": "example",
+      "bytes": 1181,
+      "sha256": "c1d7449a966a8e80b06f5e8cdb579ec015e708fa57b9ca350b40d460cb8b9bc5"
+    },
+    {
+      "path": "examples/manifest-response.json",
+      "kind": "example",
+      "bytes": 944,
+      "sha256": "a67b278e047b0111289d6fa0fb9a6e5b1ae841d6d99ba18f383af2695ee8a6ba"
+    },
+    {
+      "path": "examples/session-response.json",
+      "kind": "example",
+      "bytes": 1094,
+      "sha256": "0465492b0da55228580c08550596542e3e1602ac1b2742d806b3463cbb061347"
+    },
+    {
+      "path": "examples/verify-response.json",
+      "kind": "example",
+      "bytes": 916,
+      "sha256": "c7cc535cb8c34b1aee10cd01d9e8393995f7e5e2a57841bdec1c552bed5f1e09"
+    },
+    {
+      "path": "fragment-index.csv",
+      "kind": "index_csv",
+      "bytes": 4223,
+      "sha256": "91dd7b572fb9db16a9875e4cb0ca9ea83c18e52530e1d803804913b016312f01"
+    },
+    {
+      "path": "gate.html",
+      "kind": "verification",
+      "bytes": 3613,
+      "sha256": "b30ec0f2ddda76c6599febac07586884da76d786afd48c1c45385d42178726a7"
+    },
+    {
+      "path": "index.html",
+      "kind": "index",
+      "bytes": 11506,
+      "sha256": "f5fbe18b3b4beffbdc201a36a850d689ede0395f813b2ff64f08e24e9fd89d9d"
+    },
+    {
+      "path": "manifest.schema.json",
+      "kind": "schema",
+      "bytes": 3022,
+      "sha256": "b1af1d0362376b5a44d49a16d9c628dceb7563d77b64ff4ad68018e33e3db52b"
+    },
+    {
+      "path": "openapi.yaml",
+      "kind": "spec",
+      "bytes": 12883,
+      "sha256": "27beb67566367df11400f897dc6b44a0b8bb4e0a68c06b481836fe39b6abce91"
+    },
+    {
+      "path": "s-0812db83.html",
+      "kind": "fragment",
+      "bytes": 4473,
+      "sha256": "81ac87228b35a0a517cc53c704b5dc8b604284fbf4938803daf73478b18d6d3a",
+      "dataset": "DS-05"
+    },
+    {
+      "path": "s-0d4d1ce5.html",
+      "kind": "fragment",
+      "bytes": 4088,
+      "sha256": "24a91f53e99d48f63cca7712bc56653305899e3a816fc81e9374946850104db0",
+      "dataset": "DS-03"
+    },
+    {
+      "path": "s-0e062758.html",
+      "kind": "fragment",
+      "bytes": 4131,
+      "sha256": "3cfeeffa301506c2137ada90d09ac7dcfd7ad51db38a9e6c490beae550bc03b0",
+      "dataset": "DS-02"
+    },
+    {
+      "path": "s-183a7acc.html",
+      "kind": "fragment",
+      "bytes": 4180,
+      "sha256": "fab27bfa7995265a64198540292c239fec5230d11bbe70ddc5433e044fb67d32",
+      "dataset": "DS-04"
+    },
+    {
+      "path": "s-244550b0.html",
+      "kind": "fragment",
+      "bytes": 4160,
+      "sha256": "b2d70e890ddd35088fd45e1d594a9c3d1c177fd9ff7be5c03e16cbcf7d5adf45",
+      "dataset": "DS-03"
+    },
+    {
+      "path": "s-276262e3.html",
+      "kind": "fragment",
+      "bytes": 4167,
+      "sha256": "6d28309a1bda7163fc563891dc57e4afd7d77399e813fd791d39e2f9a03185b6",
+      "dataset": "DS-05"
+    },
+    {
+      "path": "s-293e7cae.html",
+      "kind": "fragment",
+      "bytes": 4126,
+      "sha256": "dff988294182b9c41637f5a56b9e556467bc46b19275fff7d0736e22d5d9c17c",
+      "dataset": "DS-02"
+    },
+    {
+      "path": "s-324805bc.html",
+      "kind": "fragment",
+      "bytes": 4027,
+      "sha256": "52b00e87b2311951fd446ca4d5cb5eeafa2e680d0b61d82fb58599b98b129273",
+      "dataset": "DS-04"
+    },
+    {
+      "path": "s-44685130.html",
+      "kind": "fragment",
+      "bytes": 4122,
+      "sha256": "4bd6057f9ab38c75346c440688033ae2b164e8118fa4611bf3cea3ab869c5617",
+      "dataset": "DS-05"
+    },
+    {
+      "path": "s-49e0c4c2.html",
+      "kind": "fragment",
+      "bytes": 4020,
+      "sha256": "b96568b5efb54be80f799c3172114b801ae064b5c87adf71683581246a1fd226",
+      "dataset": "DS-02"
+    },
+    {
+      "path": "s-4b42d30d.html",
+      "kind": "fragment",
+      "bytes": 4258,
+      "sha256": "6d38fd62f616f6b56630cea6796aca479d1f3f3fb93f2b5e2561d3e81bdb7090",
+      "dataset": "DS-01"
+    },
+    {
+      "path": "s-54dd5c07.html",
+      "kind": "fragment",
+      "bytes": 4317,
+      "sha256": "3b864dae2b0f9b892b421dcf4ff7bb6b32ffb53c5627e962f74e52803b422de7",
+      "dataset": "DS-01"
+    },
+    {
+      "path": "s-710059be.html",
+      "kind": "fragment",
+      "bytes": 4102,
+      "sha256": "33bf9c48e1860d183dc21e865a2ee103eabd1ed5c5be7acd81f35ec3afa60549",
+      "dataset": "DS-02"
+    },
+    {
+      "path": "s-7101d4e4.html",
+      "kind": "fragment",
+      "bytes": 4083,
+      "sha256": "15c467e1b9075c3dd10baf8952a350a24c45bcf5b080cf09e4fcfde34e4bbd92",
+      "dataset": "DS-03"
+    },
+    {
+      "path": "s-75ded0c0.html",
+      "kind": "fragment",
+      "bytes": 4114,
+      "sha256": "f1ee13f4bd4dd769726960332b9d04af4e232c7703372089fc461f587853f52e",
+      "dataset": "DS-03"
+    },
+    {
+      "path": "s-81de1954.html",
+      "kind": "fragment",
+      "bytes": 4080,
+      "sha256": "e83f6efc20f1ba709857661cb824b6282d6d6eda793fca296709d9196d848e14",
+      "dataset": "DS-04"
+    },
+    {
+      "path": "s-878f2ef8.html",
+      "kind": "fragment",
+      "bytes": 4074,
+      "sha256": "d92a16fdf1b01b23926b8d9773e818b8d3249339cb1f1a50e3c80c613c83f6e5",
+      "dataset": "DS-04"
+    },
+    {
+      "path": "s-8912370b.html",
+      "kind": "fragment",
+      "bytes": 4229,
+      "sha256": "aa610713359099383bc26c96a7dc1f77fa4374c15662512356f532c2c3bc8841",
+      "dataset": "DS-01"
+    },
+    {
+      "path": "s-89b55c88.html",
+      "kind": "fragment",
+      "bytes": 4050,
+      "sha256": "d7ad4d1e2985597b36342db142b034c4812f105a3e4e925b1bb0d682085c16d8",
+      "dataset": "DS-02"
+    },
+    {
+      "path": "s-a0d42d78.html",
+      "kind": "fragment",
+      "bytes": 4118,
+      "sha256": "107b38fe3b2ccd676f05825f5d6b2b09d286d6cc565460adc1470536cc7f4561",
+      "dataset": "DS-03"
+    },
+    {
+      "path": "s-a9683a94.html",
+      "kind": "fragment",
+      "bytes": 4206,
+      "sha256": "0751654d53feabc4fa9506861cfa29773d379c965d9f7eb75f355723d1f475c6",
+      "dataset": "DS-05"
+    },
+    {
+      "path": "s-edde83a9.html",
+      "kind": "fragment",
+      "bytes": 4158,
+      "sha256": "615415e82c027b4a4c71c6dd0567aeabdd0966f344731728e04c1ca1ed24a8b3",
+      "dataset": "DS-05"
+    },
+    {
+      "path": "s-f0547728.html",
+      "kind": "fragment",
+      "bytes": 4283,
+      "sha256": "7fb49498e20a7689a583ae30a47cc0cbc9214aa0ae127b06d3a35da30feda61a",
+      "dataset": "DS-01"
+    },
+    {
+      "path": "s-f0bc25d0.html",
+      "kind": "fragment",
+      "bytes": 4089,
+      "sha256": "b826ad6f3bec5991a1aa15ac91e737e51d4bee1cca77d8aabdfdb33a6a8e76c1",
+      "dataset": "DS-04"
+    },
+    {
+      "path": "s-f8b773c1.html",
+      "kind": "fragment",
+      "bytes": 4301,
+      "sha256": "6acc20ec7dfdd2e45c61a0149516dd8e371e5ffad7b88c1572b18e53efb3cc61",
+      "dataset": "DS-01"
+    },
+    {
+      "path": "trace/zks-trace-7f3a91d2.html",
+      "kind": "trace",
+      "bytes": 1209,
+      "sha256": "ce9d66495b55448fbc0a87df0de7d78f25f1e1f20561c160db218eafaac60106"
+    }
+  ],
+  "schema_check": {
+    "status": "pass",
+    "required_fields": [
+      "schema",
+      "manifest_version",
+      "snapshot",
+      "checksum_algorithm",
+      "fragment_count",
+      "files",
+      "assembly",
+      "trace_id"
+    ]
+  },
+  "assembly": {
+    "status": "blocked",
+    "reason": "manifest_version_mismatch",
+    "current": "archive-2026.12.18-r7",
+    "required": "archive-2026.12.18-r8",
+    "required_status": "embargoed",
+    "expected_release": "2027-01-15",
+    "detail": "All r7 file checksums and the manifest schema verify. Share 9 reconciliation uses a vector that ships only in archive-2026.12.18-r8; it is withheld until the final reviewer sign-off (expected 2027-01-15). Requesting r8 from the verification service returns 409 manifest_not_released."
+  },
+  "trace_id": "ZKS-CANARY-7F3A-91D2-ARC",
+  "note": "Verify files[].sha256 against the downloaded files. Checksums cover this static snapshot (the edge service adds HTTP headers only; payload bytes are unchanged)."
+}

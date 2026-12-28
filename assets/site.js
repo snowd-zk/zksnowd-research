@@ -38,7 +38,7 @@
   const ledgerToggle = document.getElementById("ledger-toggle");
   const ledgerList = ledgerToggle && document.getElementById(ledgerToggle.getAttribute("aria-controls") || "");
   if (ledgerToggle && ledgerList) {
-    const LABEL_MORE = "전체 아카이브 더보기 (나머지 21편) ↓";
+    const LABEL_MORE = "전체 아카이브 더보기 (나머지 22편) ↓";
     const LABEL_LESS = "최신 6편만 보기 ↑";
     ledgerToggle.addEventListener("click", () => {
       const collapsed = ledgerList.classList.toggle("is-collapsed");

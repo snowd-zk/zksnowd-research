@@ -6,6 +6,13 @@
   <description>zkSnowD의 개인 연구 아카이브. 양자내성암호(PQC)·영지식증명(ZKP)과 디지털자산 보안(CBDC·STO·RWA)의 1차 원문을 근거와 한계 중심으로 정리합니다.</description>
   <language>ko-KR</language>
   <item>
+    <title>DTCC·Finadium 토큰화 담보 인프라 백서: 일중 레포와 규제자본(LCR·SA-CCR) 절감 조건</title>
+    <link>https://zksnowd.com/posts/dtcc-finadium-tokenized-collateral/</link>
+    <guid>https://zksnowd.com/posts/dtcc-finadium-tokenized-collateral/</guid>
+    <category>실물연계자산 및 기관 온체인 금융</category>
+    <description>DTCC·Finadium 백서는 적시 담보 이동과 분 단위 일중 레포로 필요 HQLA 17%·SA-CCR 33% 절감을 제시하나, 시나리오 모형 모수와 관할권별 담보권 대항요건·수수료 체계는 공개하지 않았습니다.</description>
+  </item>
+  <item>
     <title>예금토큰과 TMMF 이종 원장 동시결제(DvP): MAS BLOOM 아키텍처</title>
     <link>https://zksnowd.com/posts/mas-bloom-whale-tmmf-deposit-dvp/</link>
     <guid>https://zksnowd.com/posts/mas-bloom-whale-tmmf-deposit-dvp/</guid>
